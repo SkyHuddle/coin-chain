@@ -1,0 +1,70 @@
+{
+  "_doc": "Home (My Place): the room is the screen. Room objects are placed in normalised coordinates of the background art (nx, ny, nw) so they stay on the furniture at any aspect. UI is anchored to the safe area.",
+  "elements": [
+    {"id": "bg", "type": "image", "sprite": "bg_home", "parent": "screen", "insetx": [0, 0], "insety": [0, 0], "fit": "cover", "focus": [0.5, 0.5], "bleed": true, "decor": true, "role": "background"},
+
+    {"id": "item_espresso", "type": "image", "sprite": "wish_espresso", "parent": "bg.art", "nx": 0.255, "ny": 0.408, "pivot": "bc", "nw": 0.092, "bleed": true, "decor": true, "role": "room.item"},
+    {"id": "item_plant", "type": "image", "sprite": "wish_plant", "parent": "bg.art", "nx": 0.43, "ny": 0.585, "pivot": "bc", "nw": 0.15, "bleed": true, "decor": true, "role": "room.item"},
+
+    {"id": "wish_tag", "type": "image", "sprite": "price_tag", "parent": "bg.art", "nx": 0.56, "ny": 0.115, "pivot": "tc", "w": 136, "rotate": 2, "elev": "paper", "interactive": true, "role": "home.wish_tag",
+     "compact": {"w": 120, "ny": 0.13},
+     "children": [
+      {"id": "tag_name", "type": "text", "text": "Record\nplayer", "style": "body_l", "anchor": "tc", "insetx": [12, 12], "y": 44, "h": 44, "align": "center", "role": "tag.name",
+       "compact": {"y": 38}},
+      {"id": "tag_price", "type": "text", "text": "$8", "style": "title", "anchor": "tc", "insetx": [12, 12], "y": 92, "h": 32, "align": "center", "role": "tag.price",
+       "compact": {"y": 84}},
+      {"id": "tag_caption", "type": "text", "text": "$6.40 of $8", "style": "caption", "anchor": "tc", "insetx": [12, 12], "y": 132, "h": 16, "align": "center", "role": "tag.caption",
+       "compact": {"y": 120}},
+      {"id": "tag_bar", "type": "progress", "value": 0.8, "anchor": "tc", "insetx": [16, 16], "y": 152, "h": 14, "role": "progress.hud",
+       "compact": {"y": 140}}
+     ]},
+
+    {"id": "topbar", "type": "group", "insetx": [16, 16], "y": 8, "h": 48, "role": "home.topbar",
+     "children": [
+      {"id": "savings", "type": "image", "sprite": "savings_pill", "anchor": "ml", "x": 0, "w": 152, "h": 48, "elev": "control", "role": "savings.pill",
+       "children": [
+        {"id": "savings_icon", "type": "image", "sprite": "obj_jar", "anchor": "ml", "x": 4, "w": 40, "h": 40, "fit": "contain", "decor": true, "role": "savings.icon"},
+        {"id": "savings_amount", "type": "text", "text": "$6.40", "style": "heading", "anchor": "ml", "x": 52, "w": 84, "h": 48, "align": "left", "role": "savings.amount"}
+       ]},
+      {"id": "gear", "type": "iconbutton", "sprite": "icon_settings", "anchor": "mr", "x": 0, "size": 48, "role": "iconbutton.hud", "interactive": true}
+     ]},
+    {"id": "place_label", "type": "text", "text": "My Place", "style": "body_l", "anchor": "tl", "x": 16, "y": 64, "w": 152, "h": 24, "align": "center", "role": "home.place_label"},
+
+    {"id": "nav", "type": "image", "sprite": "card_row", "anchor": "bl", "insetx": [16, 16], "y": -8, "h": 80, "slice_scale": 0.55, "elev": "control", "role": "nav.bar",
+     "compact": {"y": -12, "h": 72},
+     "children": [
+      {"id": "nav_map", "type": "group", "parent": "nav.face", "anchor": "ml", "nx": 0.0, "x": 0, "nw": 0.25, "insety": [0, 0], "interactive": true, "role": "nav.item",
+       
+       "children": [
+        {"id": "nav_map_icon", "type": "image", "sprite": "obj_map", "anchor": "tc", "y": 8, "w": 44, "h": 44, "fit": "contain", "role": "nav.icon", "compact": {"y": 6, "w": 40, "h": 40}},
+        {"id": "nav_map_label", "type": "text", "text": "Map", "style": "caption", "anchor": "bc", "insetx": [4, 4], "y": -8, "h": 16, "align": "center", "role": "nav.label", "compact": {"y": -6}}
+       ]},
+      {"id": "nav_wish", "type": "group", "parent": "nav.face", "anchor": "ml", "nx": 0.25, "x": 0, "nw": 0.25, "insety": [0, 0], "interactive": true, "role": "nav.item",
+       
+       "children": [
+        {"id": "nav_wish_icon", "type": "image", "sprite": "obj_wishlist", "anchor": "tc", "y": 8, "w": 44, "h": 44, "fit": "contain", "role": "nav.icon", "compact": {"y": 6, "w": 40, "h": 40}},
+        {"id": "nav_wish_label", "type": "text", "text": "Wish List", "style": "caption", "anchor": "bc", "insetx": [4, 4], "y": -8, "h": 16, "align": "center", "role": "nav.label", "compact": {"y": -6}}
+       ]},
+      {"id": "nav_daily", "type": "group", "parent": "nav.face", "anchor": "ml", "nx": 0.5, "x": 0, "nw": 0.25, "insety": [0, 0], "interactive": true, "role": "nav.item",
+       
+       "children": [
+        {"id": "nav_daily_icon", "type": "image", "sprite": "obj_calendar", "anchor": "tc", "y": 8, "w": 44, "h": 44, "fit": "contain", "role": "nav.icon", "compact": {"y": 6, "w": 40, "h": 40},
+         "children": [
+          {"id": "nav_daily_badge", "type": "badge", "text": "1", "anchor": "tr", "pivot": "mc", "x": -2, "y": 4, "size": 24, "role": "badge"}
+         ]},
+        {"id": "nav_daily_label", "type": "text", "text": "Daily Deal", "style": "caption", "anchor": "bc", "insetx": [4, 4], "y": -8, "h": 16, "align": "center", "role": "nav.label", "compact": {"y": -6}}
+       ]},
+      {"id": "nav_free", "type": "group", "parent": "nav.face", "anchor": "ml", "nx": 0.75, "x": 0, "nw": 0.25, "insety": [0, 0], "interactive": true, "role": "nav.item",
+       
+       "children": [
+        {"id": "nav_free_icon", "type": "image", "sprite": "obj_coinstack", "anchor": "tc", "y": 8, "w": 44, "h": 44, "fit": "contain", "tint": {"mode": "desat", "color": "white", "amount": 0.7}, "opacity": 0.6, "role": "nav.icon", "compact": {"y": 6, "w": 40, "h": 40},
+         "children": [
+          {"id": "nav_free_lock", "type": "image", "sprite": "node_padlock", "anchor": "br", "pivot": "mc", "x": -4, "y": -4, "w": 20, "h": 20, "fit": "contain", "decor": true, "role": "nav.lock"}
+         ]},
+        {"id": "nav_free_label", "type": "text", "text": "Level 20", "style": "caption", "color": "ink_muted", "anchor": "bc", "insetx": [4, 4], "y": -8, "h": 16, "align": "center", "role": "nav.label", "compact": {"y": -6}}
+       ]}
+     ]},
+    {"id": "level_btn", "type": "button", "variant": "primary", "size": "L", "label": "Level 13", "anchor": "bc", "y": -104, "w": 240, "role": "button.primary.L",
+     "compact": {"y": -100}}
+  ]
+}

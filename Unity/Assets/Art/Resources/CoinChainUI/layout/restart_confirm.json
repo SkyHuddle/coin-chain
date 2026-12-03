@@ -1,0 +1,18 @@
+{
+  "title": "Restart confirm (from Pause).",
+  "include": ["_play_base.json", "_popup_play.json"],
+  "include_inactive": true,
+  "elements": [
+    {"id": "card", "type": "image", "sprite": "popup_frame", "slice_scale": 0.87805, "anchor": "mc", "x": 0, "y": 8, "w": 342, "h": 248, "elev": "popup", "role": "popup.card",
+     "compact": {"w": 328},
+     "children": [
+      {"id": "tab", "type": "image", "sprite": "tab_yellow", "anchor": "tc", "pivot": "mc", "w": 220, "h": 56, "rotate": -1.5, "elev": "paper", "role": "popup.title_tab",
+       "children": [
+        {"id": "tab_title", "type": "text", "text": "Restart?", "style": "title", "insetx": [12, 12], "insety": [0, 0], "align": "center", "center_in": "parent_face", "role": "popup.title"}
+       ]},
+      {"id": "msg", "type": "text", "text": "This try’s moves will be lost.", "style": "body_l", "parent": "card.face", "anchor": "tc", "insetx": [24, 24], "y": 40, "h": 22, "align": "center", "role": "popup.message"},
+      {"id": "confirm", "type": "button", "variant": "primary", "size": "L", "label": "Restart", "parent": "card.face", "anchor": "tc", "y": 86, "insetx": [24, 24]},
+      {"id": "cancel", "type": "button", "variant": "tertiary", "size": "text", "label": "Cancel", "parent": "card.face", "anchor": "tc", "y": 162, "w": 120}
+     ]}
+  ]
+}

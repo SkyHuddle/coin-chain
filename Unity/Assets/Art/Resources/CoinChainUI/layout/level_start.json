@@ -1,0 +1,28 @@
+{
+  "title": "Level start popup, opened from a map node only (the main loop uses the auto goal card instead). Moves match the HUD the level opens with.",
+  "include": ["_map_base.json", "_scrim.json"],
+  "include_inactive": true,
+  "elements": [
+    {"id": "card", "type": "image", "sprite": "popup_frame", "slice_scale": 0.87805, "anchor": "mc", "x": 0, "y": 8, "w": 342, "h": 372, "elev": "popup", "role": "popup.card",
+     "compact": {"w": 328},
+     "children": [
+      {"id": "tab", "type": "image", "sprite": "tab_yellow", "anchor": "tc", "pivot": "mc", "w": 220, "h": 56, "rotate": -1.5, "elev": "paper", "role": "popup.title_tab",
+       "children": [
+        {"id": "tab_title", "type": "text", "text": "Level 13", "style": "title", "insetx": [12, 12], "insety": [0, 0], "align": "center", "center_in": "parent_face", "role": "popup.title"}
+       ]},
+      {"id": "close", "type": "image", "sprite": "close", "anchor": "tr", "pivot": "mc", "x": -8, "y": 8, "w": 40, "h": 40, "interactive": true, "hit": 48, "elev": "control", "overhang": true, "role": "popup.close"},
+      {"id": "gnote", "type": "image", "sprite": "note", "parent": "card.face", "anchor": "tc", "y": 32, "w": 256, "h": 168, "rotate": -1.5, "elev": "paper", "role": "popup.goal_note",
+       "compact": {"w": 248, "h": 162},
+       "children": [
+        {"id": "gn_r1", "type": "group", "anchor": "tc", "y": 36, "w": 200, "h": 40, "role": "goalcard.row", "compact": {"y": 33}, "children": [
+          {"id": "gn_r1_icon", "type": "image", "sprite": "coin_25", "anchor": "ml", "w": 40, "h": 40, "role": "goalcard.icon"},
+          {"id": "gn_r1_text", "type": "text", "text": "Make 4 quarters", "style": "body_l", "anchor": "ml", "x": 52, "w": 148, "h": 40, "align": "left", "role": "goalcard.text"}]},
+        {"id": "gn_r2", "type": "group", "anchor": "tc", "y": 92, "w": 200, "h": 40, "role": "goalcard.row", "compact": {"y": 89}, "children": [
+          {"id": "gn_r2_icon", "type": "image", "sprite": "bill", "anchor": "ml", "w": 40, "h": 40, "fit": "contain", "role": "goalcard.icon"},
+          {"id": "gn_r2_text", "type": "text", "text": "Save $3", "style": "body_l", "anchor": "ml", "x": 52, "w": 148, "h": 40, "align": "left", "role": "goalcard.text"}]}
+       ]},
+      {"id": "moves", "type": "text", "text": "20 moves", "style": "body", "parent": "card.face", "anchor": "tc", "insetx": [24, 24], "y": 216, "h": 20, "align": "center", "role": "popup.moves"},
+      {"id": "play", "type": "button", "variant": "primary", "size": "L", "label": "Play", "parent": "card.face", "anchor": "tc", "y": 260, "insetx": [24, 24]}
+     ]}
+  ]
+}

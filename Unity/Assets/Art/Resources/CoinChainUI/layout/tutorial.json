@@ -1,0 +1,33 @@
+{
+  "title": "Level 1 tutorial: one line, ghost finger on the exact coins, the rest dimmed 55%. Undo, meter and jar are not shown yet (they arrive at levels 3-4).",
+  "include": ["_play_base.json"],
+  "patch": {
+    "bottombar": {"hidden": true},
+    "g1_icon": {"sprite": "coin_05"}, "g1_count": {"text": "2"},
+    "g2": {"hidden": true},
+    "goal_row": {"w": 64},
+    "moves_num": {"text": "10"},
+    "board": {"cells": [
+       "1 5 1 10 1 5",
+       "5 1 10 5 1 1",
+       "1 10 1 1 1 10",
+       "10 5 1 1 1 5",
+       "1 1 5 10 1 1",
+       "5 10 1 5 1 5",
+       "1 5 10 1 5 10"
+    ],
+    "lit": [[3, 2], [3, 3], [3, 4], [4, 4], [5, 4]],
+    "select": [[3, 2], [3, 3], [3, 4]], "finger": [3, 4], "sel_state": "building"}
+  },
+  "elements": [
+    {"id": "coach_dim", "type": "rect", "parent": "screen", "fill": {"color": "navy", "opacity": 0.55}, "cutout": ["board:3:2", "board:3:3", "board:3:4", "board:4:4", "board:5:4"], "cutout_pad": 2, "bleed": true, "decor": true, "role": "coach.scrim"},
+    {"id": "sum", "type": "sumtag", "parent": "board:3:4", "anchor": "tc", "pivot": "bc", "x": 0, "y": -12, "text": "3¢", "role": "sumtag"},
+    {"id": "hand", "type": "image", "sprite": "hand_point", "parent": "board:3:4", "anchor": "mc", "pivot": [0.03, 0.70], "x": 0, "y": 4, "w": 80, "opacity": 0.92, "decor": true, "role": "coach.finger"},
+    {"id": "coach", "type": "image", "sprite": "coach_bubble", "parent": "board", "anchor": "tc", "pivot": "tc", "x": 0, "y": 16, "w": 296, "h": 112, "flipx": true, "rotate": -1, "elev": "paper", "role": "coach.bubble",
+     "compact": {"w": 280, "h": 104, "y": 12},
+     "children": [
+      {"id": "coach_text", "type": "text", "text": "Drag across coins that\nadd up to 5¢.", "style": "body_l", "insetx": [24, 24], "y": 20, "h": 52, "align": "center", "role": "coach.text",
+       "compact": {"y": 16}}
+     ]}
+  ]
+}

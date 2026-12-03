@@ -1,0 +1,22 @@
+{
+  "title": "Buying a wish (from the tag or the Wish List): one item, one button. After Buy the card closes and the item drops into its spot.",
+  "include": ["_home_base.json", "_scrim.json"],
+  "include_inactive": true,
+  "patch": {"savings_amount": {"text": "$8.20"}, "tag_caption": {"text": "$8.20 of $8"}, "tag_bar": {"value": 1.0}},
+  "elements": [
+    {"id": "card", "type": "image", "sprite": "popup_frame", "slice_scale": 0.87805, "anchor": "mc", "x": 0, "y": 8, "w": 342, "h": 412, "elev": "popup", "role": "popup.card",
+     "compact": {"w": 328},
+     "children": [
+      {"id": "tab", "type": "image", "sprite": "tab_yellow", "anchor": "tc", "pivot": "mc", "w": 220, "h": 56, "rotate": -1.5, "elev": "paper", "role": "popup.title_tab",
+       "children": [
+        {"id": "tab_title", "type": "text", "text": "Your wish", "style": "title", "insetx": [12, 12], "insety": [0, 0], "align": "center", "center_in": "parent_face", "role": "popup.title"}
+       ]},
+      {"id": "close", "type": "image", "sprite": "close", "anchor": "tr", "pivot": "mc", "x": -8, "y": 8, "w": 40, "h": 40, "interactive": true, "hit": 48, "elev": "control", "overhang": true, "role": "popup.close"},
+      {"id": "hero", "type": "image", "sprite": "wish_record_player", "parent": "card.face", "anchor": "tc", "y": 32, "h": 128, "fit": "contain", "w": 160, "role": "popup.hero"},
+      {"id": "name", "type": "text", "text": "Record player", "style": "title", "parent": "card.face", "anchor": "tc", "insetx": [24, 24], "y": 176, "h": 32, "align": "center", "role": "buy.name"},
+      {"id": "where", "type": "text", "text": "Goes on the sideboard", "style": "body", "parent": "card.face", "anchor": "tc", "insetx": [24, 24], "y": 212, "h": 20, "align": "center", "role": "buy.where"},
+      {"id": "have", "type": "text", "text": "You have $8.20", "style": "body_l", "parent": "card.face", "anchor": "tc", "insetx": [24, 24], "y": 252, "h": 24, "align": "center", "role": "buy.have"},
+      {"id": "buy", "type": "button", "variant": "primary", "size": "L", "label": "Buy · $8", "parent": "card.face", "anchor": "tc", "y": 300, "insetx": [24, 24]}
+     ]}
+  ]
+}

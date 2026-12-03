@@ -1,0 +1,974 @@
+{
+ "_doc": [
+  "Which design file feeds each sprite id the game uses. Read by Tools/import-art.py (python Tools/import-art.py).",
+  "Base: every id in design/screens2/sprites/registry.json (the screens2 kit, measured there). Entries under 'sprites'",
+  "replace or add ids. To restyle, point an id at a new file and re-run the importer, then rebuild: no code changes.",
+  "Sprite options: file (relative to the repo root), kind 'plain' | 'nine', prep 'kit' (strip the baked grey shadow and",
+  "trim, as screens2/tools/prep_sprites.py does) | 'paper' (same, paper edges) | 'none', max (longest side in px after",
+  "import), border [l,t,r,b] px of the source (nine only; default: measured from the corner radius), face [l,t,r,b] px",
+  "inside the body where labels centre ('frame' = measured inner edge of an enamel frame), k (fixed 9-slice scale,",
+  "source px -> 3x px, replaces a numeric slice_scale in the layouts), face_pt (choose k so the face starts this many pt",
+  "inside the edge), shadow {elev, pt} (engine shadow from the elevation token; pt = typical body height in pt), null =",
+  "the id is not shipped (the engine shows its placeholder hook)."
+ ],
+ "registry": "design/screens2/sprites/registry.json",
+ "layouts": "design/screens2/layout",
+ "tokens": "design/screens2/tokens.json",
+ "fonts": {
+  "dir": "design/screens2/fonts",
+  "files": [
+   "Nunito-Black.ttf",
+   "Nunito-ExtraBold.ttf",
+   "Nunito-Bold.ttf"
+  ],
+  "licence": "OFL-Nunito.txt"
+ },
+ "atlas": {
+  "page": 2048,
+  "pad": 3
+ },
+ "sprites": {
+  "popup_frame": {
+   "file": "design/gen12/sprites/panels2/01.png",
+   "kind": "nine",
+   "prep": "kit",
+   "face": "frame",
+   "face_pt": 12,
+   "shadow": {
+    "elev": "popup",
+    "pt": 440
+   }
+  },
+  "sheet_frame": {
+   "file": "design/gen12/sprites/panels2/02.png",
+   "kind": "nine",
+   "prep": "kit",
+   "face": "frame",
+   "face_pt": 12,
+   "mid_at": 0.2,
+   "shadow": {
+    "elev": "popup",
+    "pt": 600
+   }
+  },
+  "card_row": {
+   "file": "design/gen12/sprites/panels2/03.png",
+   "kind": "nine",
+   "prep": "kit",
+   "face": "frame",
+   "face_pt": 6,
+   "layout_face_pt": 1.83,
+   "keep_middle": true,
+   "shadow": {
+    "elev": "control",
+    "pt": 80
+   }
+  },
+  "moves_pill": {
+   "file": "design/gen12/sprites/controls2/03.png",
+   "kind": "nine",
+   "prep": "kit",
+   "face": "rim",
+   "shadow": {
+    "elev": "control",
+    "pt": 88
+   }
+  },
+  "moves_pill_low": {
+   "file": "design/gen12/sprites/controls2/02.png",
+   "kind": "nine",
+   "prep": "kit",
+   "face": "rim",
+   "shadow": {
+    "elev": "control",
+    "pt": 88
+   }
+  },
+  "moves_pill_pale": {
+   "file": "design/gen12/sprites/controls2/01.png",
+   "kind": "nine",
+   "prep": "kit",
+   "face": "rim",
+   "shadow": {
+    "elev": "control",
+    "pt": 88
+   }
+  },
+  "savings_pill": {
+   "shadow": {
+    "elev": "control",
+    "pt": 48
+   }
+  },
+  "savings_pill_jar": {
+   "file": "design/gen12/sprites/controls2/04.png",
+   "kind": "nine",
+   "prep": "kit",
+   "border_left_frac": 0.4,
+   "face": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "coin_05": {
+   "grade": {
+    "desat": 0.62,
+    "warm": 0.025,
+    "gain": 1.02
+   }
+  },
+  "streak_chip": {
+   "file": "design/gen12/sprites/controls2/05.png",
+   "kind": "nine",
+   "prep": "kit",
+   "face": "rim"
+  },
+  "street_sign": {
+   "file": "design/gen12/sprites/controls2/06.png",
+   "kind": "plain",
+   "prep": "kit",
+   "max": 420,
+   "shadow": {
+    "elev": "paper",
+    "pt": 90
+   }
+  },
+  "goal_card": {
+   "file": "design/gen12/sprites/paper2/01.png",
+   "kind": "plain",
+   "prep": "paper",
+   "shadow": {
+    "elev": "float",
+    "pt": 200
+   }
+  },
+  "strip_left": {
+   "file": "design/gen12/sprites/paper2/02.png",
+   "kind": "nine",
+   "prep": "paper",
+   "border": [
+    40,
+    30,
+    40,
+    30
+   ],
+   "shadow": {
+    "elev": "paper",
+    "pt": 56
+   }
+  },
+  "jar_label": {
+   "file": "design/gen12/sprites/paper2/03.png",
+   "kind": "plain",
+   "prep": "paper"
+  },
+  "tag_bubble": {
+   "file": "design/gen11/sprites/kitA-paper/09.png",
+   "kind": "plain",
+   "prep": "paper",
+   "max": 480,
+   "shadow": {
+    "elev": "paper",
+    "pt": 90
+   }
+  },
+  "here_tab": {
+   "file": "design/gen12/sprites/paper2/04.png",
+   "kind": "plain",
+   "prep": "paper",
+   "max": 300,
+   "shadow": {
+    "elev": "paper",
+    "pt": 40
+   }
+  },
+  "goal_tile": {
+   "file": "design/gen12/sprites/paper2/05.png",
+   "kind": "plain",
+   "prep": "kit",
+   "max": 240
+  },
+  "paid_stamp": {
+   "file": "design/gen12/sprites/stamp/01.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 300
+  },
+  "paid_stamp_flat": {
+   "file": "design/gen12/sprites/stamp/02.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 300
+  },
+  "round_btn": {
+   "file": "design/gen12/sprites/round-btn-derived/01-idle.png",
+   "kind": "plain",
+   "prep": "kit",
+   "max": 200
+  },
+  "round_btn_pressed": {
+   "file": "design/gen12/sprites/round-btn-derived/02-pressed.png",
+   "kind": "plain",
+   "prep": "kit",
+   "max": 200
+  },
+  "obj_jar": {
+   "file": "design/gen12/sprites/jar6/04.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 200
+  },
+  "obj_bill": {
+   "file": "design/gen12/sprites/icons-obj2/02.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 200
+  },
+  "obj_map": {
+   "file": "design/gen12/sprites/icons-obj2/03.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 200
+  },
+  "obj_calendar": {
+   "file": "design/gen12/sprites/icons-obj2/04.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 200
+  },
+  "obj_wishlist": {
+   "file": "design/gen12/sprites/icons-obj2/05.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 200
+  },
+  "obj_coinstack": {
+   "file": "design/gen12/sprites/icons-obj2/06.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 200
+  },
+  "obj_key": {
+   "file": "design/gen12/sprites/icons-obj2/07.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 200
+  },
+  "jar_1": {
+   "file": "design/gen12/sprites/jar6/01.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 380
+  },
+  "jar_2": {
+   "file": "design/gen12/sprites/jar6/02.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 380
+  },
+  "jar_3": {
+   "file": "design/gen12/sprites/jar6/03.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 380
+  },
+  "jar_4": {
+   "file": "design/gen12/sprites/jar6/04.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 380
+  },
+  "jar_5": {
+   "file": "design/gen12/sprites/jar6/05.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 380
+  },
+  "jar_6": {
+   "file": "design/gen12/sprites/jar6/06.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 380
+  },
+  "jar_hero": {
+   "file": "design/gen12/sprites/jar-hero/01.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 560
+  },
+  "tab_yellow": {
+   "shadow": {
+    "elev": "paper",
+    "pt": 56
+   }
+  },
+  "tab_coral": {
+   "shadow": {
+    "elev": "paper",
+    "pt": 56
+   }
+  },
+  "note": {
+   "shadow": {
+    "elev": "paper",
+    "pt": 104
+   },
+   "shadow2": {
+    "elev": "float",
+    "pt": 204
+   }
+  },
+  "note_big": {
+   "shadow": {
+    "elev": "float",
+    "pt": 160
+   }
+  },
+  "toast": {
+   "shadow": {
+    "elev": "paper",
+    "pt": 48
+   }
+  },
+  "coach_bubble": {
+   "shadow": {
+    "elev": "paper",
+    "pt": 112
+   }
+  },
+  "price_tag": {
+   "shadow": {
+    "elev": "paper",
+    "pt": 188
+   }
+  },
+  "tag_body": {
+   "shadow": {
+    "elev": "float",
+    "pt": 40
+   }
+  },
+  "close": {
+   "shadow": {
+    "elev": "control",
+    "pt": 40
+   }
+  },
+  "btn_green": {
+   "shadow": {
+    "elev": "control",
+    "pt": 60
+   }
+  },
+  "btn_green_pressed": {
+   "shadow": {
+    "elev": "control",
+    "pt": 60
+   }
+  },
+  "btn_blue": {
+   "shadow": {
+    "elev": "control",
+    "pt": 52
+   }
+  },
+  "btn_blue_pressed": {
+   "shadow": {
+    "elev": "control",
+    "pt": 52
+   }
+  },
+  "btn_white": {
+   "_doc": "round 2: secondary button without a lip (Tools/make-flat-button.py): white face, 2 pt sky rim",
+   "file": "Tools/art-generated/btn_flat.png",
+   "kind": "nine",
+   "prep": "none",
+   "border": [
+    66,
+    66,
+    66,
+    66
+   ],
+   "face": [
+    7,
+    7,
+    7,
+    7
+   ],
+   "shadow": {
+    "elev": "control",
+    "pt": 52
+   }
+  },
+  "btn_white_pressed": {
+   "_doc": "round 2: secondary button without a lip (Tools/make-flat-button.py): white face, 2 pt sky rim",
+   "file": "Tools/art-generated/btn_flat_pressed.png",
+   "kind": "nine",
+   "prep": "none",
+   "border": [
+    66,
+    66,
+    66,
+    66
+   ],
+   "face": [
+    7,
+    7,
+    7,
+    7
+   ],
+   "shadow": {
+    "elev": "control",
+    "pt": 52
+   }
+  },
+  "icon_pause": {
+   "shadow": {
+    "elev": "control",
+    "pt": 48
+   }
+  },
+  "icon_settings": {
+   "shadow": {
+    "elev": "control",
+    "pt": 48
+   }
+  },
+  "icon_undo": {
+   "shadow": {
+    "elev": "control",
+    "pt": 56
+   }
+  },
+  "icon_left": {
+   "shadow": {
+    "elev": "control",
+    "pt": 48
+   }
+  },
+  "icon_right": {
+   "shadow": {
+    "elev": "control",
+    "pt": 48
+   }
+  },
+  "node_copper": {
+   "max": 240,
+   "shadow": {
+    "elev": "control",
+    "pt": 64
+   }
+  },
+  "node_silver": {
+   "max": 240,
+   "shadow": {
+    "elev": "control",
+    "pt": 64
+   }
+  },
+  "node_quarter": {
+   "max": 240,
+   "shadow": {
+    "elev": "control",
+    "pt": 64
+   }
+  },
+  "node_bill": {
+   "max": 240,
+   "shadow": {
+    "elev": "control",
+    "pt": 64
+   }
+  },
+  "node_locked": {
+   "max": 240,
+   "shadow": {
+    "elev": "control",
+    "pt": 64
+   }
+  },
+  "node_current": {
+   "max": 280,
+   "shadow": {
+    "elev": "control",
+    "pt": 80
+   }
+  },
+  "node_pulse": {
+   "max": 320
+  },
+  "node_padlock": {
+   "max": 120
+  },
+  "hand_point": {
+   "max": 300
+  },
+  "hand_press": {
+   "max": 300
+  },
+  "bill": {
+   "max": 260
+  },
+  "bill_fly": {
+   "max": 260
+  },
+  "iou": {
+   "file": "design/gen14/sprites/iou2/01-iou.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 240
+  },
+  "iou_paid": {
+   "file": "design/gen14/sprites/iou2/03-paid.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 240
+  },
+  "box": {
+   "max": 200
+  },
+  "box_torn": {
+   "max": 200
+  },
+  "gap": {
+   "max": 200
+  },
+  "ring_white": {
+   "max": 200
+  },
+  "obj_iou": {
+   "_doc": "gen14 IOU icon (large lettering)",
+   "file": "design/gen14/sprites/iou2/02-iou-icon.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 160
+  },
+  "obj_box": {
+   "max": 200
+  },
+  "confetti_*": {
+   "max": 96
+  },
+  "burst_01": {
+   "file": "design/gen13/sprites/burst/01.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 170
+  },
+  "burst_02": {
+   "file": "design/gen13/sprites/burst/02.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 170
+  },
+  "burst_03": {
+   "file": "design/gen13/sprites/burst/03.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 170
+  },
+  "burst_04": {
+   "file": "design/gen13/sprites/burst/04.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 170
+  },
+  "burst_05": {
+   "file": "design/gen13/sprites/burst/05.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 170
+  },
+  "burst_06": {
+   "file": "design/gen13/sprites/burst/06.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 170
+  },
+  "burst_07": {
+   "file": "design/gen13/sprites/burst/07.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 170
+  },
+  "burst_08": {
+   "file": "design/gen13/sprites/burst/08.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 170
+  },
+  "note150": {
+   "_doc": "gen14 goal note 1.5:1 (no tape) for the goal card",
+   "file": "design/gen14/sprites/note/note-150.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 900,
+   "shadow": {
+    "elev": "float",
+    "pt": 200
+   }
+  },
+  "sel_ring": {
+   "_doc": "round 4: the selected-coin ring (sprites2 golden ring)",
+   "file": "design/sprites2/coins/ring_25.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 200
+  },
+  "sel_ring_valid": {
+   "_doc": "round 4: the same ring turned green for a valid sum",
+   "file": "design/sprites2/coins/ring_25.png",
+   "kind": "plain",
+   "prep": "none",
+   "max": 200,
+   "grade": {
+    "desat": 0.0,
+    "mul": [
+     0.22,
+     0.84,
+     0.2
+    ]
+   }
+  },
+  "note_tall": {
+   "_doc": "round 5: the HUD Goals note, portrait: gen14 note-130 as a 9-slice (plain paper middle stretched, the curled bottom-right corner kept whole)",
+   "file": "design/gen14/sprites/note/note-130.png",
+   "kind": "nine",
+   "prep": "none",
+   "border": [
+    40,
+    40,
+    200,
+    220
+   ],
+   "k": 0.5,
+   "shadow": {
+    "elev": "paper",
+    "pt": 110
+   }
+  }
+ },
+ "include": [
+  "tape",
+  "coin_01",
+  "coin_05",
+  "coin_10",
+  "coin_25",
+  "shadow_round",
+  "shadow_square",
+  "tile_light",
+  "tile_blue",
+  "tile_highlight",
+  "board_frame",
+  "iou",
+  "iou_paid",
+  "box",
+  "box_torn",
+  "gap",
+  "bill",
+  "bill_fly",
+  "ring_white",
+  "hand_point",
+  "hand_press",
+  "note_big",
+  "tag_body",
+  "tag_pointer",
+  "progress_track",
+  "progress_fill",
+  "toggle_on",
+  "toggle_off",
+  "segmented",
+  "badge",
+  "counter",
+  "dot",
+  "close",
+  "btn_green",
+  "btn_green_pressed",
+  "btn_blue",
+  "btn_blue_pressed",
+  "btn_white",
+  "btn_white_pressed",
+  "btn_disabled",
+  "icon_right",
+  "icon_home",
+  "icon_restart",
+  "icon_lock",
+  "node_silver",
+  "node_quarter",
+  "node_bill",
+  "confetti_*",
+  "obj_iou",
+  "obj_box"
+ ],
+ "backgrounds": {
+  "_doc": "Full-screen art, one texture each (not packed). crop_top: share of the image height removed at the top (the home ceiling). blur_top: [share of height, gaussian sigma px] for a soft wall band.",
+  "bg_play": {
+   "file": "design/gen12/bg-play-1179x2556.png",
+   "blur_top": [
+    0.19,
+    0
+   ]
+  },
+  "bg_home": {
+   "file": "design/gen13/room2-1179x2556.png"
+  },
+  "bg_place2": {
+   "file": "design/gen13/place-balcony-1179x2556.png",
+   "crop_top": 0.04
+  },
+  "bg_place3": {
+   "file": "design/gen14/place-studio2-1179x2556.png"
+  },
+  "bg_place4": {
+   "file": "design/gen14/place-getaway2-1179x2556.png"
+  },
+  "bg_map_1": {
+   "file": "design/gen13/map/map-tile-1.png",
+   "path": true,
+   "path_json": "design/gen13/map/map-tile-1-path.json"
+  },
+  "bg_map_2": {
+   "file": "design/gen13/map/map-tile-2.png",
+   "path": true,
+   "path_json": "design/gen13/map/map-tile-2-path.json"
+  },
+  "bg_map_3": {
+   "file": "design/gen13/map/map-tile-3.png",
+   "path": true,
+   "path_json": "design/gen13/map/map-tile-3-path.json"
+  }
+ },
+ "background_max": [
+  1179,
+  2556
+ ],
+ "coins": {
+  "_doc": "Board coins: the blend stills (registry coin_NN, 172 px canvas = one cell) and the hybrid strips (640 px frames at 512 px per cell, i.e. 1.25 cells; flip frame 12 is the still).",
+  "values": {
+   "1": "01",
+   "5": "05",
+   "10": "10",
+   "25": "25"
+  },
+  "diameter": {
+   "1": 0.74,
+   "5": 0.8,
+   "10": 0.68,
+   "25": 0.9
+  },
+  "flip": "design/coins3d/sprites_hybrid/flip/coin_{k}_flip_strip.png",
+  "spin": "design/coins3d/sprites_hybrid/spin/coin_{k}_spin_strip.png",
+  "cell_px": 112
+ },
+ "places": [
+  {
+   "_doc": "gen13 spots (anchor = bottom centre, drawn size) in px of each 1179 x 2556 background (before the crop).",
+   "room": 1,
+   "bg": "bg_home",
+   "items": {
+    "lights": [
+     {
+      "file": "design/gen12/sprites/wishes-home/01.png",
+      "x": 40,
+      "y": 1395,
+      "h": 680
+     }
+    ],
+    "sign": [
+     {
+      "file": "design/gen12/sprites/wishes-home/02.png",
+      "x": 528,
+      "y": 1016,
+      "h": 165
+     }
+    ],
+    "counter": [
+     {
+      "file": "design/gen13/sprites/wishes-home2/03-record-stand.png",
+      "x": 925,
+      "y": 1700,
+      "h": 620
+     }
+    ],
+    "floor": [
+     {
+      "file": "design/gen12/sprites/wishes-home/04.png",
+      "x": 235,
+      "y": 1830,
+      "h": 600
+     }
+    ],
+    "plants": [
+     {
+      "file": "design/gen12/sprites/wishes-home/05.png",
+      "x": 800,
+      "y": 1392,
+      "h": 470
+     }
+    ]
+   }
+  },
+  {
+   "room": 2,
+   "bg": "bg_place2",
+   "items": {
+    "runner": [
+     {
+      "file": "design/gen12/sprites/wishes-balcony/01.png",
+      "x": 330,
+      "y": 1085,
+      "h": 150
+     }
+    ],
+    "sconce": [
+     {
+      "file": "design/gen12/sprites/wishes-balcony/02.png",
+      "x": 693,
+      "y": 355,
+      "h": 229
+     }
+    ],
+    "clock2": [
+     {
+      "file": "design/gen12/sprites/wishes-balcony/03.png",
+      "x": 318,
+      "y": 1500,
+      "h": 320
+     }
+    ],
+    "palm": [
+     {
+      "file": "design/gen12/sprites/wishes-balcony/04.png",
+      "x": 1050,
+      "y": 1160,
+      "h": 270
+     }
+    ],
+    "portrait": [
+     {
+      "file": "design/gen12/sprites/wishes-balcony/05.png",
+      "x": 822,
+      "y": 1835,
+      "h": 610
+     }
+    ]
+   },
+   "_doc": "gen13 balcony scene, gen14 placements (spots-balcony2.json)"
+  },
+  {
+   "room": 3,
+   "bg": "bg_place3",
+   "items": {
+    "keys": [
+     {
+      "file": "design/gen14/sprites/wishes-studio2/01-desk-lamp.png",
+      "x": 400,
+      "y": 1005,
+      "h": 300
+     }
+    ],
+    "lamp3": [
+     {
+      "file": "design/gen14/sprites/wishes-studio2/02-camera.png",
+      "x": 755,
+      "y": 992,
+      "h": 88
+     }
+    ],
+    "dial": [
+     {
+      "file": "design/gen14/sprites/wishes-studio2/03-speaker-left.png",
+      "x": 612,
+      "y": 994,
+      "h": 150
+     },
+     {
+      "file": "design/gen14/sprites/wishes-studio2/04-speaker-right.png",
+      "x": 898,
+      "y": 994,
+      "h": 150
+     }
+    ],
+    "fern3": [
+     {
+      "file": "design/gen14/sprites/wishes-studio2/05-guitar.png",
+      "x": 175,
+      "y": 1725,
+      "h": 530
+     }
+    ],
+    "plaque3": [
+     {
+      "file": "design/gen14/sprites/wishes-studio2/06-digital-piano.png",
+      "x": 1045,
+      "y": 1845,
+      "h": 630
+     }
+    ]
+   },
+   "_doc": "gen14 Workshop v2 (spots-studio2.json); zoom 1.10 from the top centre keeps the worktable and 70% of the piano",
+   "zoom": 1.1
+  },
+  {
+   "room": 4,
+   "bg": "bg_place4",
+   "items": {
+    "scales": [
+     {
+      "file": "design/gen14/sprites/wishes-getaway2/01-suitcase.png",
+      "x": 140,
+      "y": 1800,
+      "h": 380
+     }
+    ],
+    "lamp4": [
+     {
+      "file": "design/gen14/sprites/wishes-getaway2/02-picnic-basket.png",
+      "x": 255,
+      "y": 1318,
+      "h": 150
+     }
+    ],
+    "wheel": [
+     {
+      "file": "design/gen14/sprites/wishes-getaway2/03-deck-chair.png",
+      "x": 545,
+      "y": 1840,
+      "h": 470
+     }
+    ],
+    "plant4": [
+     {
+      "file": "design/gen14/sprites/wishes-getaway2/04-hiking-pack.png",
+      "x": 1020,
+      "y": 1560,
+      "h": 300
+     }
+    ],
+    "crest": [
+     {
+      "file": "design/gen14/sprites/wishes-getaway2/05-canoe-layer.png",
+      "x": 919,
+      "y": 1172,
+      "h": 402,
+      "thumb": "design/gen12/sprites/wishes-getaway/05.png"
+     }
+    ]
+   },
+   "_doc": "gen14 Getaway v2 (spots-getaway2.json); the canoe is a fixed scene layer at its own position, thumbnail gen12"
+  }
+ ],
+ "wish_max": 320,
+ "map": {
+  "_doc": "The map scrolls over the tiles in order, looping. Level n sits at (n - 0.5) * spacing tile heights from the bottom, on the path centre (measured per tile) plus a small zigzag.",
+  "tiles": [
+   "bg_map_1",
+   "bg_map_2",
+   "bg_map_3"
+  ],
+  "spacing": 0.12,
+  "zigzag": 0.0
+ }
+}

@@ -1,0 +1,18 @@
+# Console build output (./build.sh recreates it)
+/build/
+/build.log
+/x/
+
+# Unity generated folders
+/Unity/Library/
+/Unity/Temp/
+/Unity/Obj/
+/Unity/Logs/
+/Unity/UserSettings/
+/Unity/Build/
+/Unity/*.csproj
+/Unity/*.sln
+
+# Local working material, not part of the source: design sources and references (2.2 GB), check screenshots (400 MB)
+/design/
+/verify/

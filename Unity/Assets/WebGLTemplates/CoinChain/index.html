@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#150A0C">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>{{{ PRODUCT_NAME }}}</title>
+  <link rel="icon" href="data:,">
+  <style>
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #150A0C;
+      overscroll-behavior: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+    #unity-canvas { position: fixed; left: 0; top: 0; width: 100vw; height: 100vh; height: 100dvh; display: block;
+      background: #150A0C; touch-action: none; outline: none; }
+    #loader { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 14px; color: #C9AFA8; font: 600 15px/1.3 system-ui, sans-serif; letter-spacing: .08em; pointer-events: none; }
+    #bar { width: 200px; height: 8px; border-radius: 4px; background: rgba(255,255,255,.08); overflow: hidden; }
+    #fill { width: 0; height: 100%; background: #F2C14E; transition: width .15s; }
+    #err { position: fixed; left: 12px; right: 12px; bottom: 12px; color: #fff; background: #7a1d1d; padding: 10px 12px;
+      border-radius: 8px; font: 13px/1.4 system-ui, sans-serif; display: none; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <canvas id="unity-canvas" tabindex="-1"></canvas>
+  <div id="loader"><div>COIN CHAIN</div><div id="bar"><div id="fill"></div></div></div>
+  <div id="err"></div>
+  <script>
+    window.__ccErrors = [];
+    // Audio unlock: browsers start every AudioContext suspended until a user gesture. Track the contexts Unity creates
+    // and resume them on the first (and any later) tap / click / key, so the very first coin tap is audible.
+    (function () {
+      var ctxs = window.__ccAudioContexts = [];
+      ['AudioContext', 'webkitAudioContext'].forEach(function (name) {
+        var Orig = window[name];
+        if (!Orig) return;
+        var Wrapped = function (opts) { var c = new Orig(opts); ctxs.push(c); return c; };
+        Wrapped.prototype = Orig.prototype;
+        window[name] = Wrapped;
+      });
+      function unlock() { ctxs.forEach(function (c) { if (c.state !== 'running' && c.state !== 'closed') { try { c.resume(); } catch (e) { } } }); }
+      ['pointerdown', 'pointerup', 'touchstart', 'touchend', 'mousedown', 'keydown'].forEach(function (t) { document.addEventListener(t, unlock, { capture: true, passive: true }); });
+      window.__ccAudio = function () { return ctxs.map(function (c) { return c.state; }); };
+    })();
+    function ccShowError(msg) {
+      window.__ccErrors.push(String(msg));
+      var e = document.getElementById('err');
+      e.textContent = String(msg);
+      e.style.display = 'block';
+    }
+    // Stop pinch-zoom / double-tap zoom / page scroll from stealing drags on phones.
+    ['gesturestart', 'dblclick'].forEach(function (t) { document.addEventListener(t, function (e) { e.preventDefault(); }, { passive: false }); });
+    document.addEventListener('touchmove', function (e) { e.preventDefault(); }, { passive: false });
+  </script>
+  <script src="Build/{{{ LOADER_FILENAME }}}"></script>
+  <script>
+    var canvas = document.querySelector('#unity-canvas');
+    var config = {
+      arguments: [],
+      dataUrl: "Build/{{{ DATA_FILENAME }}}",
+      frameworkUrl: "Build/{{{ FRAMEWORK_FILENAME }}}",
+#if USE_THREADS
+      workerUrl: "Build/{{{ WORKER_FILENAME }}}",
+#endif
+#if USE_WASM
+      codeUrl: "Build/{{{ CODE_FILENAME }}}",
+#endif
+#if MEMORY_FILENAME
+      memoryUrl: "Build/{{{ MEMORY_FILENAME }}}",
+#endif
+#if SYMBOLS_FILENAME
+      symbolsUrl: "Build/{{{ SYMBOLS_FILENAME }}}",
+#endif
+      streamingAssetsUrl: "StreamingAssets",
+      companyName: {{{ JSON.stringify(COMPANY_NAME) }}},
+      productName: {{{ JSON.stringify(PRODUCT_NAME) }}},
+      productVersion: {{{ JSON.stringify(PRODUCT_VERSION) }}},
+      matchWebGLToCanvasSize: true,
+      autoSyncPersistentDataPath: true,
+      devicePixelRatio: Math.min(window.devicePixelRatio || 1, 3),
+      showBanner: function (msg, type) { if (type === 'error') ccShowError(msg); else console.warn(msg); }
+    };
+    createUnityInstance(canvas, config, function (p) {
+      document.getElementById('fill').style.width = (100 * p) + '%';
+    }).then(function (instance) {
+      window.unityInstance = instance;
+      document.getElementById('loader').style.display = 'none';
+    }).catch(function (message) { ccShowError(message); });
+  </script>
+</body>
+</html>

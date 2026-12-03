@@ -1,0 +1,15 @@
+{
+  "_doc": "Engine layout in the screens2 format (not a designed screen): Privacy / Credits text card. Built from the same tokens and kit.",
+  "include": ["_scrim.json"],
+  "elements": [
+    {"id": "card", "type": "image", "sprite": "popup_frame", "slice_scale": 0.87805, "anchor": "mc", "x": 0, "y": 8, "w": 342, "h": 420, "elev": "popup", "role": "popup.card",
+     "compact": {"w": 328},
+     "children": [
+      {"id": "tab", "type": "image", "sprite": "tab_yellow", "anchor": "tc", "pivot": "mc", "w": 220, "h": 56, "rotate": -1.5, "elev": "paper", "role": "popup.title_tab",
+       "children": [
+        {"id": "tab_title", "type": "text", "text": "Privacy", "style": "title", "insetx": [12, 12], "insety": [0, 0], "align": "center", "center_in": "parent_face"}]},
+      {"id": "body", "type": "text", "text": "", "style": "body", "parent": "card.face", "anchor": "tl", "insetx": [24, 24], "y": 36, "h": 232, "align": "left", "valign": "top", "wrap": true},
+      {"id": "ok", "type": "button", "variant": "primary", "size": "L", "label": "Got it", "parent": "card.face", "anchor": "bc", "y": -24, "insetx": [24, 24]}
+     ]}
+  ]
+}

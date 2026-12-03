@@ -1,0 +1,41 @@
+{
+  "title": "Settings (home gear): labelled switches with visible state, Free Play moves, help, legal. No developer lab in sight.",
+  "include": ["_home_base.json", "_scrim.json"],
+  "include_inactive": true,
+  "elements": [
+    {"id": "card", "type": "image", "sprite": "popup_frame", "slice_scale": 0.87805, "anchor": "mc", "x": 0, "y": 8, "w": 342, "h": 536, "elev": "popup", "role": "popup.card",
+     "compact": {"w": 328, "h": 536},
+     "children": [
+      {"id": "tab", "type": "image", "sprite": "tab_yellow", "anchor": "tc", "pivot": "mc", "w": 220, "h": 56, "rotate": -1.5, "elev": "paper", "role": "popup.title_tab",
+       "children": [
+        {"id": "tab_title", "type": "text", "text": "Settings", "style": "title", "insetx": [12, 12], "insety": [0, 0], "align": "center", "center_in": "parent_face", "role": "popup.title"}
+       ]},
+      {"id": "close", "type": "image", "sprite": "close", "anchor": "tr", "pivot": "mc", "x": -8, "y": 8, "w": 40, "h": 40, "interactive": true, "hit": 48, "elev": "control", "overhang": true, "role": "popup.close"},
+      {"id": "rows", "type": "group", "parent": "card.face", "anchor": "tc", "insetx": [24, 24], "y": 32, "h": 200, "role": "settings.rows",
+       "children": [
+        {"id": "r1", "type": "group", "anchor": "tl", "insetx": [0, 0], "y": 0, "h": 44, "role": "settings.row", "children": [
+          {"id": "r1_label", "type": "text", "text": "Sound", "style": "body_l", "anchor": "ml", "x": 0, "w": 160, "h": 44, "align": "left", "role": "settings.label"},
+          {"id": "r1_toggle", "type": "toggle", "on": true, "anchor": "mr", "x": 0, "hit": 44}]},
+        {"id": "r2", "type": "group", "anchor": "tl", "insetx": [0, 0], "y": 52, "h": 44, "role": "settings.row", "children": [
+          {"id": "r2_label", "type": "text", "text": "Music", "style": "body_l", "anchor": "ml", "x": 0, "w": 160, "h": 44, "align": "left", "role": "settings.label"},
+          {"id": "r2_toggle", "type": "toggle", "on": true, "anchor": "mr", "x": 0, "hit": 44}]},
+        {"id": "r3", "type": "group", "anchor": "tl", "insetx": [0, 0], "y": 104, "h": 44, "role": "settings.row", "children": [
+          {"id": "r3_label", "type": "text", "text": "Vibration", "style": "body_l", "anchor": "ml", "x": 0, "w": 160, "h": 44, "align": "left", "role": "settings.label"},
+          {"id": "r3_toggle", "type": "toggle", "on": true, "anchor": "mr", "x": 0, "hit": 44}]},
+        {"id": "r4", "type": "group", "anchor": "tl", "insetx": [0, 0], "y": 156, "h": 44, "role": "settings.row", "children": [
+          {"id": "r4_label", "type": "text", "text": "Reduce motion", "style": "body_l", "anchor": "ml", "x": 0, "w": 160, "h": 44, "align": "left", "role": "settings.label"},
+          {"id": "r4_toggle", "type": "toggle", "on": false, "anchor": "mr", "x": 0, "hit": 44}]}
+       ]},
+      {"id": "fp_label", "type": "text", "text": "Free Play moves", "style": "body_l", "parent": "card.face", "anchor": "tl", "insetx": [24, 24], "y": 256, "h": 24, "align": "left", "role": "settings.label"},
+      {"id": "seg", "type": "image", "sprite": "segmented", "parent": "card.face", "anchor": "tc", "insetx": [24, 24], "y": 288, "h": 44, "slice_scale": "height", "interactive": true, "role": "segmented",
+       "children": [
+        {"id": "seg_a", "type": "text", "text": "Limited", "style": "body_l", "anchor": "ml", "x": 6, "w": 124, "insety": [4, 8], "align": "center", "role": "segmented.label_on"},
+        {"id": "seg_b", "type": "text", "text": "No limit", "style": "label_enamel", "anchor": "mr", "x": -6, "w": 124, "insety": [4, 8], "align": "center", "role": "segmented.label_off"}
+       ]},
+      {"id": "howto", "type": "button", "variant": "neutral", "size": "M", "label": "How to play", "style": "body_l", "parent": "card.face", "anchor": "tc", "y": 356, "insetx": [24, 24]},
+      {"id": "privacy", "type": "button", "variant": "tertiary", "size": "text", "label": "Privacy", "parent": "card.face", "anchor": "tc", "x": -64, "y": 420, "w": 112},
+      {"id": "credits", "type": "button", "variant": "tertiary", "size": "text", "label": "Credits", "parent": "card.face", "anchor": "tc", "x": 64, "y": 420, "w": 112},
+      {"id": "version", "type": "text", "text": "Version 1.4.0", "style": "caption", "color": "ink_muted", "parent": "card.face", "anchor": "tc", "insetx": [24, 24], "y": 472, "h": 16, "align": "center", "role": "settings.version"}
+     ]}
+  ]
+}

@@ -1,0 +1,3 @@
+{"elements": [
+  {"id": "scrim", "type": "rect", "parent": "screen", "fill": {"color": "navy", "opacity": 0.5}, "bleed": true, "decor": true, "role": "scrim"}
+]}

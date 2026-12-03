@@ -1,0 +1,30 @@
+{
+  "version": 3,
+  "note": "Places and wish lists (saving-up theme, uiux-audit C.2 / H.4; aged up for an adult audience on 2026-12-01: the player saves up for things they want). Each place holds 15 levels and 5 wishes; prices are in cents and come from the simulator (`Sim levels economy --tune`, Levels/economy-report.md). Wish ids are the old vault item ids, kept so saves that bought an item keep it. Art keys: optional sprite wish_<id> (thumbnail), layers=true -> room<N>_<id>_before / _after / room<N>_thumb_<id> (placeholders until the art pass); otherwise the shared icon named in art at x/y in the 390x430 place space.",
+  "rooms": [
+    { "name": "My Place", "layers": true, "items": [
+      { "id": "lights",   "name": "Houseplant",       "short": "Plant",    "price": 200 },
+      { "id": "floor",    "name": "Armchair",         "short": "Chair",    "price": 900 },
+      { "id": "counter",  "name": "Record player",    "short": "Records",  "price": 1200 },
+      { "id": "sign",     "name": "Espresso machine", "short": "Espresso", "price": 1500 },
+      { "id": "plants",   "name": "Bicycle",          "short": "Bicycle",  "price": 2200 } ] },
+    { "name": "Market Street", "items": [
+      { "id": "runner",   "name": "Herb planter",     "short": "Boxes",    "price": 850, "art": "item_bell", "x": 100, "y": 330 },
+      { "id": "sconce",   "name": "String lights",     "short": "Table",    "price": 1200, "art": "item_lamp", "x": 290, "y": 300 },
+      { "id": "clock2",   "name": "Bistro set",        "short": "Rack",     "price": 1700, "art": "item_clock", "x": 195, "y": 150 },
+      { "id": "palm",     "name": "Barbecue",           "short": "Camera",   "price": 2100, "art": "item_plant", "x": 50, "y": 360 },
+      { "id": "portrait", "name": "Egg chair",          "short": "Scooter",  "price": 2900, "art": "item_sign", "x": 330, "y": 140 } ] },
+    { "name": "The Workshop", "items": [
+      { "id": "keys",     "name": "Desk lamp",        "short": "Tools",    "price": 850, "art": "item_bell", "x": 100, "y": 330 },
+      { "id": "lamp3",    "name": "Camera",  "short": "Radio",    "price": 1300, "art": "item_lamp", "x": 290, "y": 300 },
+      { "id": "dial",     "name": "Speakers",       "short": "Amp",      "price": 1700, "art": "item_clock", "x": 195, "y": 150 },
+      { "id": "fern3",    "name": "Guitar",         "short": "Drums",    "price": 2200, "art": "item_plant", "x": 50, "y": 360 },
+      { "id": "plaque3",  "name": "Digital piano",  "short": "Guitar",   "price": 3100, "art": "item_sign", "x": 330, "y": 140 } ] },
+    { "name": "The Getaway", "items": [
+      { "id": "scales",   "name": "Suitcase",          "short": "Hammock",  "price": 1100, "art": "item_bell", "x": 100, "y": 330 },
+      { "id": "lamp4",    "name": "Picnic basket",         "short": "Fire pit", "price": 1700, "art": "item_lamp", "x": 290, "y": 300 },
+      { "id": "wheel",    "name": "Deck chair",            "short": "Kayak",    "price": 2300, "art": "item_clock", "x": 195, "y": 150 },
+      { "id": "plant4",   "name": "Hiking pack",        "short": "Scope",    "price": 2900, "art": "item_plant", "x": 50, "y": 360 },
+      { "id": "crest",    "name": "Canoe",     "short": "Trip",     "price": 4100, "art": "item_sign", "x": 330, "y": 140 } ] }
+  ]
+}

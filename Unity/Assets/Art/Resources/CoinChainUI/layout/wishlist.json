@@ -1,0 +1,52 @@
+{
+  "title": "Wish List sheet over home: five wishes for My Place, one affordable (the only green button), bought rows dimmed.",
+  "include": ["_home_base.json", "_scrim.json"],
+  "include_inactive": true,
+  "patch": {"savings_amount": {"text": "$8.20"}, "tag_caption": {"text": "$8.20 of $8"}, "tag_bar": {"value": 1.0}},
+  "elements": [
+    {"id": "sheet", "type": "image", "sprite": "popup_frame", "slice_scale": 0.87805, "parent": "screen", "anchor": "bl", "insetx": [0, 0], "y": 24, "h": 616, "elev": "popup", "bleed": true, "role": "sheet",
+     "compact": {"h": 600},
+     "children": [
+      {"id": "handle", "type": "image", "sprite": "sheet_handle", "parent": "sheet.face", "anchor": "tc", "y": 8, "w": 48, "decor": true, "role": "sheet.handle"},
+      {"id": "close", "type": "image", "sprite": "close", "anchor": "tr", "pivot": "mc", "x": -32, "y": 32, "w": 40, "h": 40, "interactive": true, "hit": 48, "elev": "control", "overhang": true, "role": "popup.close"},
+      {"id": "title", "type": "text", "text": "My Place", "style": "title", "parent": "sheet.face", "anchor": "tl", "x": 24, "y": 24, "w": 200, "h": 32, "align": "left", "role": "sheet.title"},
+      {"id": "count", "type": "text", "text": "2 of 5 bought", "style": "body", "parent": "sheet.face", "anchor": "tl", "x": 24, "y": 64, "w": 200, "h": 20, "align": "left", "role": "sheet.subtitle"},
+      {"id": "place_bar", "type": "progress", "value": 0.4, "parent": "sheet.face", "anchor": "tl", "insetx": [24, 24], "y": 92, "h": 14, "role": "progress.hud"},
+
+      {"id": "row1", "type": "group", "parent": "sheet.face", "anchor": "tl", "insetx": [24, 24], "y": 130, "h": 72, "opacity": 0.7, "role": "wish.row", "children": [
+        {"id": "row1_tile", "type": "image", "sprite": "tile_blue", "anchor": "ml", "w": 56, "h": 56, "opacity": 0.7, "role": "wish.thumb_bg"},
+        {"id": "row1_thumb", "parent": "row1_tile", "type": "image", "sprite": "wish_plant", "anchor": "mc", "x": 0, "w": 40, "h": 40, "fit": "contain", "opacity": 0.7, "role": "wish.thumb"},
+        {"id": "row1_name", "type": "text", "text": "Fiddle-leaf fig", "style": "body_l", "anchor": "tl", "x": 72, "y": 14, "w": 150, "h": 24, "align": "left", "valign": "baseline", "baseline": 17, "opacity": 0.7, "role": "wish.name"},
+        {"id": "row1_state", "type": "text", "text": "Bought", "style": "body", "anchor": "tl", "x": 72, "y": 38, "w": 112, "h": 20, "align": "left", "role": "wish.state"},
+        {"id": "row1_check", "type": "image", "sprite": "icon_check", "anchor": "mr", "x": -8, "w": 32, "h": 32, "decor": true, "role": "wish.check"}]},
+
+      {"id": "row2", "type": "group", "parent": "sheet.face", "anchor": "tl", "insetx": [24, 24], "y": 210, "h": 72, "role": "wish.row", "children": [
+        {"id": "row2_tile", "type": "image", "sprite": "tile_blue", "anchor": "ml", "w": 56, "h": 56, "opacity": 0.7, "role": "wish.thumb_bg"},
+        {"id": "row2_thumb", "parent": "row2_tile", "type": "image", "sprite": "wish_espresso", "anchor": "mc", "x": 0, "w": 40, "h": 40, "fit": "contain", "opacity": 0.7, "role": "wish.thumb"},
+        {"id": "row2_name", "type": "text", "text": "Espresso machine", "style": "body_l", "anchor": "tl", "x": 72, "y": 14, "w": 160, "h": 24, "align": "left", "valign": "baseline", "baseline": 17, "opacity": 0.7, "role": "wish.name"},
+        {"id": "row2_state", "type": "text", "text": "Bought", "style": "body", "anchor": "tl", "x": 72, "y": 38, "w": 112, "h": 20, "align": "left", "role": "wish.state"},
+        {"id": "row2_check", "type": "image", "sprite": "icon_check", "anchor": "mr", "x": -8, "w": 32, "h": 32, "decor": true, "role": "wish.check"}]},
+
+      {"id": "row3", "type": "group", "parent": "sheet.face", "anchor": "tl", "insetx": [24, 24], "y": 290, "h": 72, "role": "wish.row", "children": [
+        {"id": "row3_tile", "type": "image", "sprite": "tile_blue", "anchor": "ml", "w": 56, "h": 56, "role": "wish.thumb_bg"},
+        {"id": "row3_thumb", "parent": "row3_tile", "type": "image", "sprite": "wish_record_player", "anchor": "mc", "x": 0, "w": 40, "h": 40, "fit": "contain", "role": "wish.thumb"},
+        {"id": "row3_name", "type": "text", "text": "Record player", "style": "body_l", "anchor": "tl", "x": 72, "y": 14, "w": 120, "h": 24, "align": "left", "valign": "baseline", "baseline": 17, "role": "wish.name"},
+        {"id": "row3_state", "type": "text", "text": "Ready · $8", "style": "body", "anchor": "tl", "x": 72, "y": 38, "w": 112, "h": 20, "align": "left", "role": "wish.state"},
+        {"id": "row3_buy", "type": "button", "variant": "primary", "size": "S", "label": "Buy · $8", "anchor": "mr", "x": 0, "w": 112, "role": "button.primary.S", "compact": {"label": "Buy", "w": 96}}]},
+
+      {"id": "row4", "type": "group", "parent": "sheet.face", "anchor": "tl", "insetx": [24, 24], "y": 370, "h": 72, "role": "wish.row", "children": [
+        {"id": "row4_tile", "type": "image", "sprite": "tile_blue", "anchor": "ml", "w": 56, "h": 56, "role": "wish.thumb_bg"},
+        {"id": "row4_thumb", "parent": "row4_tile", "type": "image", "sprite": "wish_armchair", "anchor": "mc", "x": 0, "w": 40, "h": 40, "fit": "contain", "role": "wish.thumb"},
+        {"id": "row4_name", "type": "text", "text": "Armchair", "style": "body_l", "anchor": "tl", "x": 72, "y": 14, "w": 120, "h": 24, "align": "left", "valign": "baseline", "baseline": 17, "role": "wish.name"},
+        {"id": "row4_bar", "type": "progress", "value": 0.68, "anchor": "tl", "x": 72, "y": 44, "insetx": [72, 80], "h": 14, "role": "progress.hud"},
+        {"id": "row4_price", "type": "text", "text": "$12", "style": "heading", "anchor": "mr", "x": 0, "w": 64, "h": 24, "align": "right", "role": "wish.price"}]},
+
+      {"id": "row5", "type": "group", "parent": "sheet.face", "anchor": "tl", "insetx": [24, 24], "y": 450, "h": 72, "role": "wish.row", "children": [
+        {"id": "row5_tile", "type": "image", "sprite": "tile_blue", "anchor": "ml", "w": 56, "h": 56, "role": "wish.thumb_bg"},
+        {"id": "row5_thumb", "parent": "row5_tile", "type": "image", "sprite": "wish_bicycle", "anchor": "mc", "x": 0, "w": 40, "h": 40, "fit": "contain", "role": "wish.thumb"},
+        {"id": "row5_name", "type": "text", "text": "City bicycle", "style": "body_l", "anchor": "tl", "x": 72, "y": 14, "w": 120, "h": 24, "align": "left", "valign": "baseline", "baseline": 17, "role": "wish.name"},
+        {"id": "row5_bar", "type": "progress", "value": 0.41, "anchor": "tl", "x": 72, "y": 44, "insetx": [72, 80], "h": 14, "role": "progress.hud"},
+        {"id": "row5_price", "type": "text", "text": "$20", "style": "heading", "anchor": "mr", "x": 0, "w": 64, "h": 24, "align": "right", "role": "wish.price"}]}
+     ]}
+  ]
+}

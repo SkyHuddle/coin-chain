@@ -1,0 +1,76 @@
+{
+  "_doc": "Shared gameplay layer: background, HUD row, bottom bar, board. Included by every gameplay screen and by the popups that sit over play.",
+  "elements": [
+    {"id": "bg", "type": "image", "sprite": "bg_play", "parent": "screen", "insetx": [0, 0], "insety": [0, 0], "fit": "cover", "bleed": true, "decor": true, "role": "background"},
+
+    {"id": "hud", "type": "group", "insetx": [16, 16], "y": 8, "h": 104, "role": "hud.row",
+     "compact": {"y": 8, "h": 80},
+     "children": [
+      {"id": "goal_note", "type": "image", "sprite": "note", "anchor": "ml", "x": 0, "w": 170, "h": 104, "rotate": -2, "elev": "paper", "role": "hud.goal_note",
+       "compact": {"w": 148, "h": 80},
+       "children": [
+        {"id": "goal_label", "type": "text", "text": "Goals", "style": "caption", "anchor": "tc", "insetx": [12, 12], "y": 16, "h": 16, "align": "center", "role": "hud.label",
+         "compact": {"y": 8}},
+        {"id": "goal_row", "type": "group", "anchor": "tc", "y": 44, "w": 144, "h": 40, "role": "hud.goal_row",
+         "compact": {"y": 30, "w": 124, "h": 36},
+         "children": [
+          {"id": "g1", "type": "group", "anchor": "ml", "x": 0, "w": 68, "h": 40, "role": "hud.goal",
+           "compact": {"w": 58, "h": 36},
+           "children": [
+            {"id": "g1_icon", "type": "image", "sprite": "coin_25", "anchor": "ml", "x": 0, "w": 36, "h": 36, "role": "hud.goal_icon", "compact": {"w": 28, "h": 28}},
+            {"id": "g1_count", "type": "text", "text": "3", "style": "numeral_m", "anchor": "ml", "x": 40, "w": 28, "h": 40, "align": "left", "role": "hud.goal_count", "compact": {"x": 32, "w": 26, "h": 36}}
+           ]},
+          {"id": "g2", "type": "group", "anchor": "mr", "x": 0, "w": 68, "h": 40, "role": "hud.goal",
+           "compact": {"w": 58, "h": 36},
+           "children": [
+            {"id": "g2_icon", "type": "image", "sprite": "bill", "anchor": "ml", "x": 0, "w": 36, "fit": "contain", "h": 36, "role": "hud.goal_icon", "compact": {"w": 28, "h": 28}},
+            {"id": "g2_count", "type": "text", "text": "2", "style": "numeral_m", "anchor": "ml", "x": 40, "w": 28, "h": 40, "align": "left", "role": "hud.goal_count", "compact": {"x": 32, "w": 26, "h": 36}}
+           ]}
+         ]}
+       ]},
+      {"id": "moves", "type": "image", "sprite": "moves_pill", "anchor": "ml", "x": 186, "w": 100, "h": 88, "elev": "control", "role": "hud.moves",
+       "compact": {"x": 160, "w": 96, "h": 80},
+       "children": [
+        {"id": "moves_num", "type": "text", "text": "18", "style": "numeral_l", "anchor": "tc", "insetx": [8, 8], "y": 8, "h": 44, "align": "center", "role": "hud.moves_num",
+         "compact": {"y": 6, "h": 40}},
+        {"id": "moves_label", "type": "text", "text": "Moves", "style": "label_enamel", "anchor": "tc", "insetx": [8, 8], "y": 52, "h": 18, "align": "center", "role": "hud.moves_label",
+         "compact": {"y": 46}}
+       ]},
+      {"id": "pause", "type": "iconbutton", "sprite": "icon_pause", "anchor": "mr", "x": 0, "size": 48, "role": "iconbutton.hud", "interactive": true}
+     ]},
+
+    {"id": "bottombar", "type": "group", "anchor": "bl", "insetx": [16, 16], "y": -8, "h": 96, "role": "bottombar",
+     "compact": {"y": -12, "h": 76},
+     "children": [
+      {"id": "undo", "type": "iconbutton", "sprite": "icon_undo", "anchor": "ml", "x": 0, "size": 56, "role": "iconbutton.undo", "interactive": true,
+       "compact": {"size": 52, "w": 52, "h": 52},
+       "children": [
+        {"id": "undo_count", "type": "badge", "sprite": "counter", "text": "1", "text_stroke": null, "anchor": "br", "pivot": "mc", "x": -6, "y": -6, "size": 24, "role": "undo.counter"}
+       ]},
+      {"id": "meter", "type": "group", "anchor": "ml", "x": 72, "w": 174, "h": 36, "role": "hud.meter",
+       "compact": {"x": 68, "w": 160},
+       "children": [
+        {"id": "meter_label", "type": "text", "text": "65¢ toward $1", "style": "caption", "anchor": "tl", "insetx": [0, 0], "y": 0, "h": 16, "align": "center", "role": "hud.meter_label"},
+        {"id": "meter_bar", "type": "progress", "value": 0.65, "anchor": "bl", "insetx": [0, 0], "y": 0, "h": 16, "role": "progress.hud"}
+       ]},
+      {"id": "jar", "type": "image", "sprite": "jar_2", "overhang": true, "anchor": "br", "pivot": "br", "x": 0, "y": 0, "w": 96, "role": "hud.jar",
+       "compact": {"w": 60},
+       "children": [
+        {"id": "jar_label", "type": "text", "text": "$3", "style": "heading", "anchor": "mc", "insetx": [16, 16], "y": 10, "h": 24, "align": "center", "role": "hud.jar_label",
+         "compact": {"y": 6, "insetx": [8, 8]}}
+       ]}
+     ]},
+
+    {"id": "board", "type": "board", "anchor": "tc", "x": 0, "w": 374, "center_between": ["hud", "bottombar"], "role": "board",
+     "compact": {"w": 344},
+     "cells": [
+       "5 1 10 1 5 1",
+       "25 5 1 10 1 5",
+       "1 10 5 1 25 10",
+       "10 10 1 5 1 1",
+       "1 5 5 5 10 5",
+       "5 1 10 1 5 25",
+       "10 1 1 25 1 5"
+     ]}
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "_doc": "Map (Market Street). Nodes sit on the stone path in normalised coordinates of the background art, so they follow the path at any aspect. 64 pt nodes (hit 72), current 80 pt.",
+  "elements": [
+    {"id": "bg", "type": "image", "sprite": "bg_map", "parent": "screen", "insetx": [0, 0], "insety": [0, 0], "fit": "cover", "bleed": true, "decor": true, "role": "background"},
+
+    {"id": "n9", "type": "image", "sprite": "node_copper", "parent": "bg.art", "nx": 0.626, "ny": 0.758, "pivot": "mc", "w": 64, "h": 64, "elev": "control", "interactive": true, "hit": 72, "flex": true, "role": "map.node",
+     "children": [
+      {"id": "n9_num", "type": "text", "text": "9", "style": "numeral_m", "color": "white", "style_over": {"stroke": {"w": 2, "color": "navy"}}, "insetx": [0, 0], "insety": [0, 0], "align": "center", "center_in": "parent_face", "optical_x": true, "role": "map.node_num"},
+      {"id": "n9_paid", "type": "image", "sprite": "paid_stamp", "anchor": "bc", "pivot": "mc", "x": 0, "y": 2, "w": 48, "rotate": -8, "decor": true, "role": "map.paid"}]},
+    {"id": "n10", "type": "image", "sprite": "node_copper", "parent": "bg.art", "nx": 0.468, "ny": 0.646, "pivot": "mc", "w": 64, "h": 64, "elev": "control", "interactive": true, "hit": 72, "flex": true, "role": "map.node",
+     "children": [
+      {"id": "n10_num", "type": "text", "text": "10", "style": "numeral_m", "color": "white", "style_over": {"stroke": {"w": 2, "color": "navy"}}, "insetx": [0, 0], "insety": [0, 0], "align": "center", "center_in": "parent_face", "optical_x": true, "role": "map.node_num"},
+      {"id": "n10_paid", "type": "image", "sprite": "paid_stamp", "anchor": "bc", "pivot": "mc", "x": 0, "y": 2, "w": 48, "rotate": -8, "decor": true, "role": "map.paid"}]},
+    {"id": "n11", "type": "image", "sprite": "node_copper", "parent": "bg.art", "nx": 0.4, "ny": 0.527, "pivot": "mc", "w": 64, "h": 64, "elev": "control", "interactive": true, "hit": 72, "flex": true, "role": "map.node",
+     "children": [
+      {"id": "n11_num", "type": "text", "text": "11", "style": "numeral_m", "color": "white", "style_over": {"stroke": {"w": 2, "color": "navy"}}, "insetx": [0, 0], "insety": [0, 0], "align": "center", "center_in": "parent_face", "optical_x": true, "role": "map.node_num"},
+      {"id": "n11_paid", "type": "image", "sprite": "paid_stamp", "anchor": "bc", "pivot": "mc", "x": 0, "y": 2, "w": 48, "rotate": -8, "decor": true, "role": "map.paid"}]},
+    {"id": "n12", "type": "image", "sprite": "node_copper", "parent": "bg.art", "nx": 0.52, "ny": 0.42, "pivot": "mc", "w": 64, "h": 64, "elev": "control", "interactive": true, "hit": 72, "flex": true, "role": "map.node",
+     "children": [
+      {"id": "n12_num", "type": "text", "text": "12", "style": "numeral_m", "color": "white", "style_over": {"stroke": {"w": 2, "color": "navy"}}, "insetx": [0, 0], "insety": [0, 0], "align": "center", "center_in": "parent_face", "optical_x": true, "role": "map.node_num"},
+      {"id": "n12_paid", "type": "image", "sprite": "paid_stamp", "anchor": "bc", "pivot": "mc", "x": 0, "y": 2, "w": 48, "rotate": -8, "decor": true, "role": "map.paid"}]},
+
+    {"id": "n13_pulse", "type": "image", "sprite": "node_pulse", "parent": "bg.art", "nx": 0.468, "ny": 0.30, "pivot": "mc", "w": 104, "h": 104, "opacity": 0.6, "decor": true, "bleed": true, "role": "map.pulse"},
+    {"id": "n13", "type": "image", "sprite": "node_current", "parent": "bg.art", "nx": 0.468, "ny": 0.30, "pivot": "mc", "w": 80, "h": 80, "elev": "control", "interactive": true, "flex": true, "role": "map.node_current",
+     "children": [
+      {"id": "n13_num", "type": "text", "text": "13", "style": "title", "insetx": [0, 0], "insety": [0, 0], "align": "center", "center_in": "parent_face", "optical_x": true, "role": "map.node_num_current"},
+      {"id": "here", "type": "image", "sprite": "tab_yellow", "anchor": "mr", "pivot": "ml", "x": 16, "w": 128, "h": 32, "rotate": 2, "elev": "paper", "role": "map.here", "children": [
+        {"id": "here_text", "type": "text", "text": "You are here", "style": "caption", "insetx": [8, 8], "insety": [0, 0], "align": "center", "center_in": "parent_face", "role": "map.here_text"}]}
+     ]},
+    {"id": "n14", "type": "image", "sprite": "node_locked", "parent": "bg.art", "nx": 0.40, "ny": 0.165, "pivot": "mc", "w": 64, "h": 64, "elev": "control", "flex": true, "role": "map.node",
+     "children": [
+      {"id": "n14_num", "type": "text", "text": "14", "style": "numeral_m", "color": "ink", "insetx": [0, 0], "insety": [0, 0], "align": "center", "center_in": "parent_face", "optical_x": true, "role": "map.node_num_locked"},
+      {"id": "n14_lock", "type": "image", "sprite": "node_padlock", "anchor": "br", "pivot": "mc", "x": -6, "y": -6, "w": 24, "h": 24, "fit": "contain", "decor": true, "role": "map.lock"}]},
+
+    {"id": "header", "type": "group", "insetx": [16, 16], "y": 8, "h": 56, "role": "map.header",
+     "children": [
+      {"id": "back", "type": "iconbutton", "sprite": "icon_left", "anchor": "ml", "x": 0, "size": 48, "role": "iconbutton.hud", "interactive": true},
+      {"id": "street", "type": "image", "sprite": "tab_yellow", "anchor": "mc", "x": 0, "w": 220, "h": 56, "rotate": -1, "elev": "paper", "role": "popup.title_tab", "children": [
+        {"id": "street_text", "type": "text", "text": "Market Street", "style": "title", "insetx": [12, 12], "insety": [0, 0], "align": "center", "center_in": "parent_face", "role": "popup.title"}]}
+     ]},
+    {"id": "map_level", "type": "button", "variant": "primary", "size": "L", "label": "Level 13", "anchor": "bc", "y": -16, "w": 240}
+  ]
+}

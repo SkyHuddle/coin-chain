@@ -1,0 +1,22 @@
+{
+  "title": "Toast: one line of paper in the lane above the board, 2.2 s. Here the first shiny coin.",
+  "include": ["_play_base.json"],
+  "patch": {"board": {"cells": [
+       "5 1 10 1 5 1",
+       "25 5 1 10 1 5",
+       "1 10 5 1 25 10",
+       "10 1 25 1 1 1",
+       "1 5 1 5 10 5",
+       "5 1 10 1 5 25",
+       "10 1 1 25 1 5"
+    ]}, "meter_label": {"text": "90¢ toward $1"}, "meter_bar": {"value": 0.9}},
+  "elements": [
+    {"id": "shiny", "type": "image", "sprite": "ring_white", "parent": "board:3:2", "anchor": "mc", "w": 52, "h": 52, "decor": true, "role": "board.shiny_ring", "compact": {"w": 48, "h": 48}},
+    {"id": "toast", "type": "image", "sprite": "toast", "anchor": "tc", "parent": "safe", "x": 0, "center_between": ["hud", "board"], "w": 342, "h": 48, "slice_scale": "height", "elev": "paper", "role": "toast",
+     "compact": {"w": 328, "h": 44},
+     "children": [
+      {"id": "toast_text", "type": "text", "text": "Shiny coin! Use it again for a streak.", "style": "body_l", "insetx": [24, 24], "insety": [0, 0], "align": "center", "center_in": "parent_face", "role": "toast.text",
+       "compact": {"style_over": {"size": 15, "line": 20}}}
+     ]}
+  ]
+}

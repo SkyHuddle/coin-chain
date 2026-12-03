@@ -1,0 +1,5964 @@
+{
+ "generated_by": "Tools/import-art.py",
+ "pages": [
+  "atlas_0",
+  "atlas_1",
+  "atlas_2"
+ ],
+ "page_sizes": [
+  [
+   2048,
+   2048
+  ],
+  [
+   2048,
+   2048
+  ],
+  [
+   2048,
+   1248
+  ]
+ ],
+ "sprites": {
+  "badge": {
+   "page": 1,
+   "rect": [
+    1667,
+    989,
+    190,
+    195
+   ],
+   "kind": "plain",
+   "body": [
+    2,
+    3,
+    188,
+    193
+   ],
+   "face": [
+    7,
+    7,
+    7,
+    7
+   ]
+  },
+  "bill": {
+   "page": 1,
+   "rect": [
+    1343,
+    1760,
+    260,
+    154
+   ],
+   "kind": "plain",
+   "body": [
+    8,
+    6,
+    252,
+    146
+   ]
+  },
+  "bill_fly": {
+   "page": 1,
+   "rect": [
+    3,
+    1195,
+    260,
+    189
+   ],
+   "kind": "plain",
+   "body": [
+    8,
+    7,
+    252,
+    182
+   ]
+  },
+  "board_frame": {
+   "page": 1,
+   "rect": [
+    351,
+    1760,
+    162,
+    162
+   ],
+   "kind": "nine",
+   "body": [
+    4,
+    4,
+    158,
+    158
+   ],
+   "border": [
+    78,
+    78,
+    78,
+    78
+   ],
+   "face": [
+    42,
+    42,
+    42,
+    42
+   ]
+  },
+  "box": {
+   "page": 1,
+   "rect": [
+    610,
+    989,
+    191,
+    200
+   ],
+   "kind": "plain",
+   "body": [
+    11,
+    11,
+    178,
+    188
+   ]
+  },
+  "box_torn": {
+   "page": 1,
+   "rect": [
+    410,
+    989,
+    194,
+    200
+   ],
+   "kind": "plain",
+   "body": [
+    12,
+    11,
+    181,
+    188
+   ]
+  },
+  "btn_blue": {
+   "page": 1,
+   "rect": [
+    519,
+    1760,
+    162,
+    162
+   ],
+   "kind": "nine",
+   "body": [
+    2,
+    2,
+    160,
+    160
+   ],
+   "border": [
+    78,
+    78,
+    78,
+    78
+   ],
+   "face": [
+    12,
+    12,
+    12,
+    34
+   ]
+  },
+  "btn_blue_pressed": {
+   "page": 1,
+   "rect": [
+    687,
+    1760,
+    162,
+    162
+   ],
+   "kind": "nine",
+   "body": [
+    2,
+    2,
+    160,
+    160
+   ],
+   "border": [
+    78,
+    78,
+    78,
+    78
+   ],
+   "face": [
+    12,
+    12,
+    12,
+    33
+   ]
+  },
+  "btn_disabled": {
+   "page": 1,
+   "rect": [
+    1183,
+    1760,
+    154,
+    155
+   ],
+   "kind": "nine",
+   "body": [
+    2,
+    3,
+    152,
+    153
+   ],
+   "border": [
+    74,
+    75,
+    74,
+    74
+   ],
+   "face": [
+    13,
+    13,
+    13,
+    13
+   ]
+  },
+  "btn_green": {
+   "page": 1,
+   "rect": [
+    1769,
+    1760,
+    153,
+    152
+   ],
+   "kind": "nine",
+   "body": [
+    2,
+    2,
+    150,
+    150
+   ],
+   "border": [
+    73,
+    73,
+    74,
+    73
+   ],
+   "face": [
+    11,
+    11,
+    11,
+    33
+   ]
+  },
+  "btn_green_pressed": {
+   "page": 1,
+   "rect": [
+    1609,
+    1760,
+    154,
+    154
+   ],
+   "kind": "nine",
+   "body": [
+    2,
+    2,
+    152,
+    152
+   ],
+   "border": [
+    74,
+    74,
+    74,
+    74
+   ],
+   "face": [
+    12,
+    12,
+    12,
+    42
+   ]
+  },
+  "btn_white": {
+   "page": 2,
+   "rect": [
+    209,
+    889,
+    138,
+    138
+   ],
+   "kind": "nine",
+   "body": [
+    0,
+    0,
+    138,
+    138
+   ],
+   "border": [
+    66,
+    66,
+    66,
+    66
+   ],
+   "face": [
+    7,
+    7,
+    7,
+    7
+   ]
+  },
+  "btn_white_pressed": {
+   "page": 2,
+   "rect": [
+    353,
+    889,
+    138,
+    138
+   ],
+   "kind": "nine",
+   "body": [
+    0,
+    0,
+    138,
+    138
+   ],
+   "border": [
+    66,
+    66,
+    66,
+    66
+   ],
+   "face": [
+    7,
+    7,
+    7,
+    7
+   ]
+  },
+  "burst_01": {
+   "page": 1,
+   "rect": [
+    1425,
+    1580,
+    144,
+    170
+   ],
+   "kind": "plain",
+   "body": [
+    6,
+    6,
+    138,
+    164
+   ]
+  },
+  "burst_02": {
+   "page": 1,
+   "rect": [
+    1575,
+    1580,
+    91,
+    170
+   ],
+   "kind": "plain",
+   "body": [
+    5,
+    5,
+    86,
+    165
+   ]
+  },
+  "burst_03": {
+   "page": 2,
+   "rect": [
+    1623,
+    889,
+    170,
+    129
+   ],
+   "kind": "plain",
+   "body": [
+    6,
+    6,
+    164,
+    123
+   ]
+  },
+  "burst_04": {
+   "page": 1,
+   "rect": [
+    175,
+    1760,
+    170,
+    162
+   ],
+   "kind": "plain",
+   "body": [
+    6,
+    6,
+    164,
+    156
+   ]
+  },
+  "burst_05": {
+   "page": 2,
+   "rect": [
+    497,
+    889,
+    170,
+    135
+   ],
+   "kind": "plain",
+   "body": [
+    8,
+    8,
+    162,
+    126
+   ]
+  },
+  "burst_06": {
+   "page": 2,
+   "rect": [
+    673,
+    889,
+    170,
+    135
+   ],
+   "kind": "plain",
+   "body": [
+    9,
+    9,
+    161,
+    125
+   ]
+  },
+  "burst_07": {
+   "page": 2,
+   "rect": [
+    3,
+    1033,
+    170,
+    125
+   ],
+   "kind": "plain",
+   "body": [
+    10,
+    11,
+    160,
+    114
+   ]
+  },
+  "burst_08": {
+   "page": 1,
+   "rect": [
+    1021,
+    1760,
+    156,
+    157
+   ],
+   "kind": "plain",
+   "body": [
+    10,
+    10,
+    146,
+    147
+   ]
+  },
+  "card_row": {
+   "page": 1,
+   "rect": [
+    848,
+    3,
+    850,
+    247
+   ],
+   "kind": "nine",
+   "body": [
+    3,
+    2,
+    847,
+    245
+   ],
+   "border": [
+    89,
+    88,
+    89,
+    88
+   ],
+   "face": [
+    27,
+    29,
+    27,
+    27
+   ],
+   "k": 0.66667,
+   "lface": 1.83
+  },
+  "close": {
+   "page": 1,
+   "rect": [
+    269,
+    1195,
+    184,
+    188
+   ],
+   "kind": "plain",
+   "body": [
+    2,
+    3,
+    182,
+    186
+   ],
+   "face": [
+    7,
+    7,
+    7,
+    7
+   ]
+  },
+  "coach_bubble": {
+   "page": 0,
+   "rect": [
+    1477,
+    1649,
+    413,
+    255
+   ],
+   "kind": "plain",
+   "body": [
+    3,
+    2,
+    410,
+    253
+   ],
+   "face": [
+    12,
+    10,
+    12,
+    60
+   ]
+  },
+  "coin_01": {
+   "page": 1,
+   "rect": [
+    179,
+    1580,
+    172,
+    172
+   ],
+   "kind": "plain",
+   "body": [
+    22,
+    22,
+    150,
+    150
+   ]
+  },
+  "coin_05": {
+   "page": 1,
+   "rect": [
+    357,
+    1580,
+    172,
+    172
+   ],
+   "kind": "plain",
+   "body": [
+    17,
+    17,
+    155,
+    155
+   ]
+  },
+  "coin_10": {
+   "page": 1,
+   "rect": [
+    535,
+    1580,
+    172,
+    172
+   ],
+   "kind": "plain",
+   "body": [
+    28,
+    28,
+    144,
+    144
+   ]
+  },
+  "coin_25": {
+   "page": 1,
+   "rect": [
+    713,
+    1580,
+    172,
+    172
+   ],
+   "kind": "plain",
+   "body": [
+    9,
+    9,
+    163,
+    163
+   ]
+  },
+  "confetti_03": {
+   "page": 2,
+   "rect": [
+    540,
+    1033,
+    96,
+    61
+   ],
+   "kind": "plain",
+   "body": [
+    5,
+    5,
+    89,
+    56
+   ]
+  },
+  "confetti_04": {
+   "page": 1,
+   "rect": [
+    1060,
+    1930,
+    96,
+    67
+   ],
+   "kind": "plain",
+   "body": [
+    6,
+    6,
+    88,
+    61
+   ]
+  },
+  "confetti_05": {
+   "page": 1,
+   "rect": [
+    538,
+    1930,
+    96,
+    69
+   ],
+   "kind": "plain",
+   "body": [
+    7,
+    6,
+    89,
+    62
+   ]
+  },
+  "confetti_06": {
+   "page": 1,
+   "rect": [
+    1332,
+    1930,
+    96,
+    65
+   ],
+   "kind": "plain",
+   "body": [
+    6,
+    6,
+    89,
+    59
+   ]
+  },
+  "confetti_07": {
+   "page": 2,
+   "rect": [
+    1519,
+    1033,
+    96,
+    57
+   ],
+   "kind": "plain",
+   "body": [
+    5,
+    5,
+    90,
+    52
+   ]
+  },
+  "confetti_08": {
+   "page": 2,
+   "rect": [
+    1046,
+    1033,
+    96,
+    58
+   ],
+   "kind": "plain",
+   "body": [
+    5,
+    5,
+    91,
+    53
+   ]
+  },
+  "confetti_09": {
+   "page": 2,
+   "rect": [
+    1621,
+    1033,
+    96,
+    57
+   ],
+   "kind": "plain",
+   "body": [
+    5,
+    5,
+    91,
+    52
+   ]
+  },
+  "confetti_10": {
+   "page": 2,
+   "rect": [
+    1787,
+    1033,
+    96,
+    56
+   ],
+   "kind": "plain",
+   "body": [
+    5,
+    5,
+    89,
+    50
+   ]
+  },
+  "confetti_11": {
+   "page": 0,
+   "rect": [
+    928,
+    1935,
+    96,
+    79
+   ],
+   "kind": "plain",
+   "body": [
+    6,
+    6,
+    88,
+    73
+   ]
+  },
+  "confetti_12": {
+   "page": 2,
+   "rect": [
+    1148,
+    1033,
+    96,
+    58
+   ],
+   "kind": "plain",
+   "body": [
+    5,
+    5,
+    90,
+    53
+   ]
+  },
+  "confetti_13": {
+   "page": 0,
+   "rect": [
+    702,
+    1935,
+    96,
+    84
+   ],
+   "kind": "plain",
+   "body": [
+    6,
+    6,
+    88,
+    77
+   ]
+  },
+  "confetti_14": {
+   "page": 1,
+   "rect": [
+    1434,
+    1930,
+    96,
+    65
+   ],
+   "kind": "plain",
+   "body": [
+    6,
+    5,
+    90,
+    59
+   ]
+  },
+  "confetti_15": {
+   "page": 1,
+   "rect": [
+    1536,
+    1930,
+    96,
+    64
+   ],
+   "kind": "plain",
+   "body": [
+    5,
+    5,
+    89,
+    59
+   ]
+  },
+  "confetti_16": {
+   "page": 2,
+   "rect": [
+    3,
+    1164,
+    96,
+    55
+   ],
+   "kind": "plain",
+   "body": [
+    5,
+    5,
+    90,
+    49
+   ]
+  },
+  "confetti_17": {
+   "page": 2,
+   "rect": [
+    842,
+    1033,
+    96,
+    59
+   ],
+   "kind": "plain",
+   "body": [
+    5,
+    5,
+    91,
+    53
+   ]
+  },
+  "confetti_18": {
+   "page": 2,
+   "rect": [
+    944,
+    1033,
+    96,
+    59
+   ],
+   "kind": "plain",
+   "body": [
+    5,
+    5,
+    91,
+    54
+   ]
+  },
+  "confetti_19": {
+   "page": 1,
+   "rect": [
+    1914,
+    1930,
+    96,
+    62
+   ],
+   "kind": "plain",
+   "body": [
+    5,
+    6,
+    90,
+    56
+   ]
+  },
+  "confetti_20": {
+   "page": 0,
+   "rect": [
+    1550,
+    1935,
+    96,
+    74
+   ],
+   "kind": "plain",
+   "body": [
+    6,
+    6,
+    89,
+    67
+   ]
+  },
+  "confetti_21": {
+   "page": 2,
+   "rect": [
+    1250,
+    1033,
+    96,
+    58
+   ],
+   "kind": "plain",
+   "body": [
+    5,
+    6,
+    89,
+    52
+   ]
+  },
+  "confetti_22": {
+   "page": 2,
+   "rect": [
+    1352,
+    1033,
+    96,
+    58
+   ],
+   "kind": "plain",
+   "body": [
+    5,
+    5,
+    91,
+    53
+   ]
+  },
+  "counter": {
+   "page": 1,
+   "rect": [
+    3,
+    1580,
+    170,
+    174
+   ],
+   "kind": "plain",
+   "body": [
+    2,
+    2,
+    168,
+    172
+   ],
+   "face": [
+    7,
+    7,
+    7,
+    7
+   ]
+  },
+  "dot": {
+   "page": 2,
+   "rect": [
+    1799,
+    889,
+    124,
+    126
+   ],
+   "kind": "plain",
+   "body": [
+    2,
+    2,
+    122,
+    124
+   ],
+   "face": [
+    7,
+    7,
+    7,
+    7
+   ]
+  },
+  "gap": {
+   "page": 1,
+   "rect": [
+    1712,
+    757,
+    198,
+    200
+   ],
+   "kind": "plain",
+   "body": [
+    12,
+    12,
+    186,
+    188
+   ]
+  },
+  "goal_card": {
+   "page": 1,
+   "rect": [
+    1330,
+    511,
+    422,
+    227
+   ],
+   "kind": "plain",
+   "body": [
+    3,
+    3,
+    420,
+    224
+   ]
+  },
+  "goal_tile": {
+   "page": 1,
+   "rect": [
+    235,
+    511,
+    240,
+    238
+   ],
+   "kind": "plain",
+   "body": [
+    2,
+    2,
+    238,
+    237
+   ]
+  },
+  "hand_point": {
+   "page": 1,
+   "rect": [
+    3,
+    264,
+    300,
+    241
+   ],
+   "kind": "plain",
+   "body": [
+    5,
+    5,
+    295,
+    234
+   ]
+  },
+  "hand_press": {
+   "page": 1,
+   "rect": [
+    788,
+    511,
+    300,
+    232
+   ],
+   "kind": "plain",
+   "body": [
+    8,
+    5,
+    295,
+    226
+   ]
+  },
+  "here_tab": {
+   "page": 2,
+   "rect": [
+    849,
+    889,
+    300,
+    134
+   ],
+   "kind": "plain",
+   "body": [
+    2,
+    2,
+    298,
+    132
+   ]
+  },
+  "icon_check": {
+   "page": 1,
+   "rect": [
+    459,
+    1195,
+    184,
+    184
+   ],
+   "kind": "plain",
+   "body": [
+    8,
+    8,
+    176,
+    176
+   ]
+  },
+  "icon_home": {
+   "page": 1,
+   "rect": [
+    649,
+    1195,
+    184,
+    184
+   ],
+   "kind": "plain",
+   "body": [
+    8,
+    8,
+    176,
+    176
+   ]
+  },
+  "icon_left": {
+   "page": 1,
+   "rect": [
+    839,
+    1195,
+    184,
+    184
+   ],
+   "kind": "plain",
+   "body": [
+    8,
+    8,
+    176,
+    176
+   ]
+  },
+  "icon_lock": {
+   "page": 1,
+   "rect": [
+    1029,
+    1195,
+    184,
+    184
+   ],
+   "kind": "plain",
+   "body": [
+    8,
+    8,
+    176,
+    176
+   ]
+  },
+  "icon_pause": {
+   "page": 1,
+   "rect": [
+    1219,
+    1195,
+    184,
+    184
+   ],
+   "kind": "plain",
+   "body": [
+    8,
+    8,
+    176,
+    176
+   ]
+  },
+  "icon_restart": {
+   "page": 1,
+   "rect": [
+    1409,
+    1195,
+    184,
+    184
+   ],
+   "kind": "plain",
+   "body": [
+    8,
+    8,
+    176,
+    176
+   ]
+  },
+  "icon_right": {
+   "page": 1,
+   "rect": [
+    1599,
+    1195,
+    184,
+    184
+   ],
+   "kind": "plain",
+   "body": [
+    8,
+    8,
+    176,
+    176
+   ]
+  },
+  "icon_settings": {
+   "page": 1,
+   "rect": [
+    1789,
+    1195,
+    184,
+    184
+   ],
+   "kind": "plain",
+   "body": [
+    8,
+    8,
+    176,
+    176
+   ]
+  },
+  "icon_undo": {
+   "page": 1,
+   "rect": [
+    3,
+    1390,
+    184,
+    184
+   ],
+   "kind": "plain",
+   "body": [
+    8,
+    8,
+    176,
+    176
+   ]
+  },
+  "iou": {
+   "page": 1,
+   "rect": [
+    555,
+    264,
+    240,
+    240
+   ],
+   "kind": "plain",
+   "body": [
+    10,
+    9,
+    231,
+    231
+   ],
+   "dasp": 0.991
+  },
+  "iou_paid": {
+   "page": 1,
+   "rect": [
+    801,
+    264,
+    240,
+    240
+   ],
+   "kind": "plain",
+   "body": [
+    10,
+    9,
+    231,
+    231
+   ],
+   "dasp": 0.9881
+  },
+  "jar_1": {
+   "page": 0,
+   "rect": [
+    3,
+    611,
+    246,
+    380
+   ],
+   "kind": "plain",
+   "body": [
+    8,
+    8,
+    237,
+    370
+   ],
+   "dasp": 0.7076
+  },
+  "jar_2": {
+   "page": 0,
+   "rect": [
+    255,
+    611,
+    246,
+    380
+   ],
+   "kind": "plain",
+   "body": [
+    8,
+    8,
+    237,
+    370
+   ],
+   "dasp": 0.7088
+  },
+  "jar_3": {
+   "page": 0,
+   "rect": [
+    507,
+    611,
+    246,
+    380
+   ],
+   "kind": "plain",
+   "body": [
+    8,
+    8,
+    238,
+    370
+   ],
+   "dasp": 0.7088
+  },
+  "jar_4": {
+   "page": 0,
+   "rect": [
+    1263,
+    611,
+    245,
+    380
+   ],
+   "kind": "plain",
+   "body": [
+    8,
+    9,
+    237,
+    370
+   ]
+  },
+  "jar_5": {
+   "page": 0,
+   "rect": [
+    759,
+    611,
+    246,
+    380
+   ],
+   "kind": "plain",
+   "body": [
+    8,
+    8,
+    237,
+    370
+   ]
+  },
+  "jar_6": {
+   "page": 0,
+   "rect": [
+    1011,
+    611,
+    246,
+    380
+   ],
+   "kind": "plain",
+   "body": [
+    8,
+    8,
+    238,
+    370
+   ]
+  },
+  "jar_hero": {
+   "page": 0,
+   "rect": [
+    909,
+    3,
+    498,
+    560
+   ],
+   "kind": "plain",
+   "body": [
+    6,
+    5,
+    492,
+    553
+   ]
+  },
+  "jar_label": {
+   "page": 2,
+   "rect": [
+    3,
+    3,
+    391,
+    150
+   ],
+   "kind": "plain",
+   "body": [
+    2,
+    2,
+    389,
+    148
+   ]
+  },
+  "moves_pill": {
+   "page": 1,
+   "rect": [
+    1758,
+    511,
+    226,
+    226
+   ],
+   "kind": "nine",
+   "body": [
+    2,
+    2,
+    224,
+    224
+   ],
+   "border": [
+    110,
+    110,
+    110,
+    110
+   ],
+   "face": [
+    13,
+    13,
+    12,
+    14
+   ]
+  },
+  "moves_pill_low": {
+   "page": 1,
+   "rect": [
+    3,
+    757,
+    226,
+    226
+   ],
+   "kind": "nine",
+   "body": [
+    2,
+    2,
+    224,
+    224
+   ],
+   "border": [
+    110,
+    110,
+    110,
+    110
+   ],
+   "face": [
+    12,
+    13,
+    12,
+    14
+   ]
+  },
+  "moves_pill_pale": {
+   "page": 1,
+   "rect": [
+    1094,
+    511,
+    230,
+    230
+   ],
+   "kind": "nine",
+   "body": [
+    2,
+    2,
+    228,
+    228
+   ],
+   "border": [
+    112,
+    112,
+    112,
+    112
+   ],
+   "face": [
+    12,
+    13,
+    12,
+    0
+   ]
+  },
+  "node_bill": {
+   "page": 1,
+   "rect": [
+    3,
+    511,
+    226,
+    240
+   ],
+   "kind": "plain",
+   "body": [
+    7,
+    7,
+    217,
+    232
+   ]
+  },
+  "node_copper": {
+   "page": 1,
+   "rect": [
+    1047,
+    264,
+    228,
+    240
+   ],
+   "kind": "plain",
+   "body": [
+    8,
+    6,
+    221,
+    232
+   ]
+  },
+  "node_current": {
+   "page": 0,
+   "rect": [
+    3,
+    1649,
+    264,
+    280
+   ],
+   "kind": "plain",
+   "body": [
+    8,
+    8,
+    255,
+    270
+   ]
+  },
+  "node_locked": {
+   "page": 1,
+   "rect": [
+    1281,
+    264,
+    228,
+    240
+   ],
+   "kind": "plain",
+   "body": [
+    7,
+    7,
+    220,
+    232
+   ]
+  },
+  "node_padlock": {
+   "page": 2,
+   "rect": [
+    179,
+    1033,
+    101,
+    120
+   ],
+   "kind": "plain",
+   "body": [
+    6,
+    5,
+    95,
+    114
+   ]
+  },
+  "node_pulse": {
+   "page": 0,
+   "rect": [
+    630,
+    997,
+    305,
+    320
+   ],
+   "kind": "plain",
+   "body": [
+    10,
+    8,
+    295,
+    309
+   ]
+  },
+  "node_quarter": {
+   "page": 1,
+   "rect": [
+    1515,
+    264,
+    228,
+    240
+   ],
+   "kind": "plain",
+   "body": [
+    8,
+    7,
+    221,
+    232
+   ]
+  },
+  "node_silver": {
+   "page": 1,
+   "rect": [
+    1749,
+    264,
+    227,
+    240
+   ],
+   "kind": "plain",
+   "body": [
+    8,
+    6,
+    219,
+    232
+   ]
+  },
+  "note": {
+   "page": 0,
+   "rect": [
+    273,
+    1649,
+    422,
+    276
+   ],
+   "kind": "plain",
+   "body": [
+    3,
+    2,
+    420,
+    274
+   ],
+   "face": [
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  "note150": {
+   "page": 0,
+   "rect": [
+    3,
+    3,
+    900,
+    602
+   ],
+   "kind": "plain",
+   "body": [
+    2,
+    1,
+    896,
+    598
+   ]
+  },
+  "note_big": {
+   "page": 0,
+   "rect": [
+    1413,
+    3,
+    444,
+    428
+   ],
+   "kind": "plain",
+   "body": [
+    3,
+    2,
+    442,
+    426
+   ],
+   "face": [
+    10,
+    30,
+    10,
+    10
+   ]
+  },
+  "note_tall": {
+   "page": 0,
+   "rect": [
+    701,
+    1649,
+    246,
+    266
+   ],
+   "kind": "nine",
+   "body": [
+    2,
+    2,
+    241,
+    257
+   ],
+   "border": [
+    40,
+    40,
+    200,
+    220
+   ],
+   "k": 0.5
+  },
+  "obj_bill": {
+   "page": 2,
+   "rect": [
+    3,
+    889,
+    200,
+    138
+   ],
+   "kind": "plain",
+   "body": [
+    6,
+    6,
+    192,
+    133
+   ]
+  },
+  "obj_box": {
+   "page": 1,
+   "rect": [
+    1672,
+    1580,
+    200,
+    169
+   ],
+   "kind": "plain",
+   "body": [
+    6,
+    7,
+    190,
+    161
+   ]
+  },
+  "obj_calendar": {
+   "page": 1,
+   "rect": [
+    1482,
+    1390,
+    200,
+    177
+   ],
+   "kind": "plain",
+   "body": [
+    5,
+    6,
+    195,
+    171
+   ],
+   "dasp": 1.1151
+  },
+  "obj_coinstack": {
+   "page": 1,
+   "rect": [
+    193,
+    1390,
+    200,
+    183
+   ],
+   "kind": "plain",
+   "body": [
+    8,
+    7,
+    189,
+    175
+   ],
+   "dasp": 1.1262
+  },
+  "obj_iou": {
+   "page": 1,
+   "rect": [
+    855,
+    1760,
+    160,
+    160
+   ],
+   "kind": "plain",
+   "body": [
+    7,
+    6,
+    154,
+    154
+   ],
+   "dasp": 1.3136
+  },
+  "obj_jar": {
+   "page": 1,
+   "rect": [
+    986,
+    989,
+    129,
+    200
+   ],
+   "kind": "plain",
+   "body": [
+    4,
+    5,
+    125,
+    195
+   ],
+   "dasp": 0.7679
+  },
+  "obj_key": {
+   "page": 1,
+   "rect": [
+    1461,
+    989,
+    200,
+    198
+   ],
+   "kind": "plain",
+   "body": [
+    8,
+    5,
+    192,
+    192
+   ]
+  },
+  "obj_map": {
+   "page": 1,
+   "rect": [
+    1688,
+    1390,
+    200,
+    175
+   ],
+   "kind": "plain",
+   "body": [
+    7,
+    6,
+    190,
+    169
+   ],
+   "dasp": 1.1255
+  },
+  "obj_wishlist": {
+   "page": 1,
+   "rect": [
+    807,
+    989,
+    173,
+    200
+   ],
+   "kind": "plain",
+   "body": [
+    5,
+    5,
+    165,
+    195
+   ],
+   "dasp": 1.0179
+  },
+  "paid_stamp": {
+   "page": 1,
+   "rect": [
+    917,
+    1390,
+    300,
+    180
+   ],
+   "kind": "plain",
+   "body": [
+    8,
+    8,
+    292,
+    172
+   ],
+   "dasp": 1.5979
+  },
+  "paid_stamp_flat": {
+   "page": 2,
+   "rect": [
+    1298,
+    3,
+    300,
+    142
+   ],
+   "kind": "plain",
+   "body": [
+    11,
+    12,
+    288,
+    130
+   ]
+  },
+  "popup_frame": {
+   "page": 1,
+   "rect": [
+    887,
+    757,
+    202,
+    203
+   ],
+   "kind": "nine",
+   "body": [
+    2,
+    3,
+    200,
+    201
+   ],
+   "border": [
+    98,
+    99,
+    98,
+    98
+   ],
+   "face": [
+    27,
+    30,
+    27,
+    27
+   ],
+   "k": 1.33333
+  },
+  "price_tag": {
+   "page": 0,
+   "rect": [
+    1514,
+    611,
+    256,
+    354
+   ],
+   "kind": "plain",
+   "body": [
+    3,
+    2,
+    254,
+    352
+   ],
+   "face": [
+    10,
+    40,
+    10,
+    10
+   ]
+  },
+  "progress_fill": {
+   "page": 1,
+   "rect": [
+    1162,
+    1930,
+    72,
+    67
+   ],
+   "kind": "nine",
+   "body": [
+    3,
+    2,
+    69,
+    64
+   ],
+   "border": [
+    33,
+    0,
+    33,
+    0
+   ]
+  },
+  "progress_track": {
+   "page": 0,
+   "rect": [
+    512,
+    1935,
+    96,
+    92
+   ],
+   "kind": "nine",
+   "body": [
+    6,
+    4,
+    90,
+    85
+   ],
+   "border": [
+    45,
+    0,
+    45,
+    0
+   ]
+  },
+  "ring_white": {
+   "page": 1,
+   "rect": [
+    207,
+    989,
+    197,
+    200
+   ],
+   "kind": "plain",
+   "body": [
+    5,
+    6,
+    192,
+    195
+   ]
+  },
+  "round_btn": {
+   "page": 1,
+   "rect": [
+    1507,
+    757,
+    199,
+    200
+   ],
+   "kind": "plain",
+   "body": [
+    1,
+    3,
+    196,
+    198
+   ]
+  },
+  "round_btn_pressed": {
+   "page": 1,
+   "rect": [
+    3,
+    989,
+    198,
+    200
+   ],
+   "kind": "plain",
+   "body": [
+    1,
+    2,
+    196,
+    198
+   ]
+  },
+  "savings_pill": {
+   "page": 1,
+   "rect": [
+    3,
+    1760,
+    166,
+    164
+   ],
+   "kind": "nine",
+   "body": [
+    2,
+    3,
+    164,
+    162
+   ],
+   "border": [
+    80,
+    81,
+    80,
+    80
+   ]
+  },
+  "savings_pill_jar": {
+   "page": 1,
+   "rect": [
+    481,
+    511,
+    301,
+    233
+   ],
+   "kind": "nine",
+   "body": [
+    2,
+    2,
+    298,
+    231
+   ],
+   "border": [
+    180,
+    114,
+    115,
+    114
+   ]
+  },
+  "segmented": {
+   "page": 2,
+   "rect": [
+    774,
+    3,
+    148,
+    146
+   ],
+   "kind": "nine",
+   "body": [
+    2,
+    3,
+    146,
+    144
+   ],
+   "border": [
+    71,
+    72,
+    71,
+    71
+   ],
+   "face": [
+    12,
+    12,
+    12,
+    12
+   ]
+  },
+  "sel_ring": {
+   "page": 1,
+   "rect": [
+    1095,
+    757,
+    200,
+    200
+   ],
+   "kind": "plain",
+   "body": [
+    13,
+    13,
+    187,
+    187
+   ]
+  },
+  "sel_ring_valid": {
+   "page": 1,
+   "rect": [
+    1301,
+    757,
+    200,
+    200
+   ],
+   "kind": "plain",
+   "body": [
+    13,
+    13,
+    187,
+    187
+   ]
+  },
+  "shadow_round": {
+   "page": 0,
+   "rect": [
+    953,
+    1649,
+    256,
+    256
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    256,
+    256
+   ]
+  },
+  "shadow_square": {
+   "page": 0,
+   "rect": [
+    1215,
+    1649,
+    256,
+    256
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    256,
+    256
+   ]
+  },
+  "sheet_frame": {
+   "page": 1,
+   "rect": [
+    309,
+    264,
+    240,
+    241
+   ],
+   "kind": "nine",
+   "body": [
+    2,
+    3,
+    238,
+    239
+   ],
+   "border": [
+    117,
+    118,
+    117,
+    117
+   ],
+   "face": [
+    27,
+    32,
+    28,
+    25
+   ],
+   "k": 1.33333
+  },
+  "sheet_handle": {
+   "page": 2,
+   "rect": [
+    626,
+    1164,
+    125,
+    22
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    125,
+    22
+   ]
+  },
+  "streak_chip": {
+   "page": 1,
+   "rect": [
+    1878,
+    1580,
+    166,
+    165
+   ],
+   "kind": "nine",
+   "body": [
+    2,
+    2,
+    164,
+    163
+   ],
+   "border": [
+    80,
+    80,
+    80,
+    80
+   ],
+   "face": [
+    12,
+    12,
+    12,
+    12
+   ]
+  },
+  "street_sign": {
+   "page": 1,
+   "rect": [
+    422,
+    3,
+    420,
+    253
+   ],
+   "kind": "plain",
+   "body": [
+    3,
+    2,
+    418,
+    251
+   ]
+  },
+  "strip_left": {
+   "page": 1,
+   "rect": [
+    1240,
+    1930,
+    86,
+    66
+   ],
+   "kind": "nine",
+   "body": [
+    2,
+    3,
+    83,
+    64
+   ],
+   "border": [
+    40,
+    30,
+    40,
+    30
+   ]
+  },
+  "tab_coral": {
+   "page": 2,
+   "rect": [
+    286,
+    1033,
+    122,
+    117
+   ],
+   "kind": "nine",
+   "body": [
+    3,
+    3,
+    119,
+    115
+   ],
+   "border": [
+    58,
+    58,
+    58,
+    57
+   ],
+   "face": [
+    8,
+    6,
+    8,
+    8
+   ]
+  },
+  "tab_yellow": {
+   "page": 2,
+   "rect": [
+    414,
+    1033,
+    120,
+    117
+   ],
+   "kind": "nine",
+   "body": [
+    2,
+    2,
+    118,
+    115
+   ],
+   "border": [
+    57,
+    57,
+    57,
+    57
+   ],
+   "face": [
+    8,
+    6,
+    8,
+    8
+   ]
+  },
+  "tag_body": {
+   "page": 0,
+   "rect": [
+    329,
+    1935,
+    100,
+    99
+   ],
+   "kind": "nine",
+   "body": [
+    3,
+    4,
+    96,
+    95
+   ],
+   "border": [
+    47,
+    47,
+    47,
+    47
+   ],
+   "face": [
+    8,
+    6,
+    8,
+    8
+   ]
+  },
+  "tag_bubble": {
+   "page": 1,
+   "rect": [
+    3,
+    3,
+    413,
+    255
+   ],
+   "kind": "plain",
+   "body": [
+    3,
+    2,
+    410,
+    253
+   ]
+  },
+  "tag_pointer": {
+   "page": 2,
+   "rect": [
+    471,
+    1164,
+    61,
+    38
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    3,
+    61,
+    32
+   ]
+  },
+  "tape": {
+   "page": 1,
+   "rect": [
+    3,
+    1930,
+    336,
+    112
+   ],
+   "kind": "plain",
+   "body": [
+    2,
+    3,
+    334,
+    106
+   ],
+   "face": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  "tile_blue": {
+   "page": 1,
+   "rect": [
+    891,
+    1580,
+    172,
+    172
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    172,
+    172
+   ]
+  },
+  "tile_highlight": {
+   "page": 1,
+   "rect": [
+    1069,
+    1580,
+    172,
+    172
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    172,
+    172
+   ]
+  },
+  "tile_light": {
+   "page": 1,
+   "rect": [
+    1247,
+    1580,
+    172,
+    172
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    172,
+    172
+   ]
+  },
+  "toast": {
+   "page": 1,
+   "rect": [
+    399,
+    1390,
+    186,
+    183
+   ],
+   "kind": "nine",
+   "body": [
+    2,
+    2,
+    184,
+    181
+   ],
+   "border": [
+    90,
+    90,
+    90,
+    90
+   ],
+   "face": [
+    12,
+    12,
+    12,
+    12
+   ]
+  },
+  "toggle_off": {
+   "page": 2,
+   "rect": [
+    928,
+    3,
+    364,
+    144
+   ],
+   "kind": "plain",
+   "body": [
+    2,
+    3,
+    362,
+    142
+   ]
+  },
+  "toggle_on": {
+   "page": 2,
+   "rect": [
+    400,
+    3,
+    368,
+    147
+   ],
+   "kind": "plain",
+   "body": [
+    3,
+    2,
+    364,
+    145
+   ]
+  },
+  "btn_blue__control": {
+   "page": 2,
+   "rect": [
+    1889,
+    1033,
+    56,
+    56
+   ],
+   "kind": "nine",
+   "body": [
+    0,
+    0,
+    56,
+    56
+   ],
+   "border": [
+    27,
+    27,
+    27,
+    27
+   ],
+   "pad": 30,
+   "of": "btn_blue",
+   "elev": "control",
+   "ds": 0.25225
+  },
+  "btn_blue_pressed__control": {
+   "page": 2,
+   "rect": [
+    1951,
+    1033,
+    56,
+    56
+   ],
+   "kind": "nine",
+   "body": [
+    0,
+    0,
+    56,
+    56
+   ],
+   "border": [
+    27,
+    27,
+    27,
+    27
+   ],
+   "pad": 30,
+   "of": "btn_blue_pressed",
+   "elev": "control",
+   "ds": 0.25225
+  },
+  "btn_green__control": {
+   "page": 2,
+   "rect": [
+    162,
+    1164,
+    51,
+    50
+   ],
+   "kind": "nine",
+   "body": [
+    0,
+    0,
+    51,
+    50
+   ],
+   "border": [
+    25,
+    24,
+    25,
+    24
+   ],
+   "pad": 25,
+   "of": "btn_green",
+   "elev": "control",
+   "ds": 0.24752
+  },
+  "btn_green_pressed__control": {
+   "page": 2,
+   "rect": [
+    105,
+    1164,
+    51,
+    51
+   ],
+   "kind": "nine",
+   "body": [
+    0,
+    0,
+    51,
+    51
+   ],
+   "border": [
+    25,
+    25,
+    25,
+    25
+   ],
+   "pad": 25,
+   "of": "btn_green_pressed",
+   "elev": "control",
+   "ds": 0.25
+  },
+  "btn_white__control": {
+   "page": 2,
+   "rect": [
+    219,
+    1164,
+    48,
+    48
+   ],
+   "kind": "nine",
+   "body": [
+    0,
+    0,
+    48,
+    48
+   ],
+   "border": [
+    23,
+    23,
+    23,
+    23
+   ],
+   "pad": 26,
+   "of": "btn_white",
+   "elev": "control",
+   "ds": 0.25263
+  },
+  "btn_white_pressed__control": {
+   "page": 2,
+   "rect": [
+    273,
+    1164,
+    48,
+    48
+   ],
+   "kind": "nine",
+   "body": [
+    0,
+    0,
+    48,
+    48
+   ],
+   "border": [
+    23,
+    23,
+    23,
+    23
+   ],
+   "pad": 26,
+   "of": "btn_white_pressed",
+   "elev": "control",
+   "ds": 0.25263
+  },
+  "card_row__control": {
+   "page": 2,
+   "rect": [
+    642,
+    1033,
+    62,
+    61
+   ],
+   "kind": "nine",
+   "body": [
+    0,
+    0,
+    62,
+    61
+   ],
+   "border": [
+    30,
+    30,
+    30,
+    30
+   ],
+   "k": 0.66667,
+   "pad": 30,
+   "of": "card_row",
+   "elev": "control",
+   "ds": 0.25
+  },
+  "close__control": {
+   "page": 1,
+   "rect": [
+    790,
+    1930,
+    68,
+    69
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    68,
+    69
+   ],
+   "pad": 44,
+   "of": "close",
+   "elev": "control",
+   "ds": 0.25
+  },
+  "coach_bubble__paper": {
+   "page": 1,
+   "rect": [
+    345,
+    1930,
+    111,
+    72
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    111,
+    72
+   ],
+   "pad": 16,
+   "of": "coach_bubble",
+   "elev": "paper",
+   "ds": 0.25087
+  },
+  "goal_card__float": {
+   "page": 1,
+   "rect": [
+    938,
+    1930,
+    116,
+    68
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    116,
+    68
+   ],
+   "pad": 22,
+   "of": "goal_card",
+   "elev": "float",
+   "ds": 0.25092
+  },
+  "here_tab__paper": {
+   "page": 2,
+   "rect": [
+    379,
+    1164,
+    86,
+    44
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    86,
+    44
+   ],
+   "pad": 22,
+   "of": "here_tab",
+   "elev": "paper",
+   "ds": 0.24719
+  },
+  "icon_left__control": {
+   "page": 1,
+   "rect": [
+    1638,
+    1930,
+    63,
+    63
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    63,
+    63
+   ],
+   "pad": 34,
+   "of": "icon_left",
+   "elev": "control",
+   "ds": 0.25
+  },
+  "icon_pause__control": {
+   "page": 1,
+   "rect": [
+    1707,
+    1930,
+    63,
+    63
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    63,
+    63
+   ],
+   "pad": 34,
+   "of": "icon_pause",
+   "elev": "control",
+   "ds": 0.25
+  },
+  "icon_right__control": {
+   "page": 1,
+   "rect": [
+    1776,
+    1930,
+    63,
+    63
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    63,
+    63
+   ],
+   "pad": 34,
+   "of": "icon_right",
+   "elev": "control",
+   "ds": 0.25
+  },
+  "icon_settings__control": {
+   "page": 1,
+   "rect": [
+    1845,
+    1930,
+    63,
+    63
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    63,
+    63
+   ],
+   "pad": 34,
+   "of": "icon_settings",
+   "elev": "control",
+   "ds": 0.25
+  },
+  "icon_undo__control": {
+   "page": 2,
+   "rect": [
+    710,
+    1033,
+    60,
+    60
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    60,
+    60
+   ],
+   "pad": 29,
+   "of": "icon_undo",
+   "elev": "control",
+   "ds": 0.24793
+  },
+  "moves_pill__control": {
+   "page": 1,
+   "rect": [
+    640,
+    1930,
+    69,
+    69
+   ],
+   "kind": "nine",
+   "body": [
+    0,
+    0,
+    69,
+    69
+   ],
+   "border": [
+    34,
+    34,
+    34,
+    34
+   ],
+   "pad": 25,
+   "of": "moves_pill",
+   "elev": "control",
+   "ds": 0.25
+  },
+  "moves_pill_low__control": {
+   "page": 1,
+   "rect": [
+    715,
+    1930,
+    69,
+    69
+   ],
+   "kind": "nine",
+   "body": [
+    0,
+    0,
+    69,
+    69
+   ],
+   "border": [
+    34,
+    34,
+    34,
+    34
+   ],
+   "pad": 25,
+   "of": "moves_pill_low",
+   "elev": "control",
+   "ds": 0.25
+  },
+  "moves_pill_pale__control": {
+   "page": 1,
+   "rect": [
+    462,
+    1930,
+    70,
+    70
+   ],
+   "kind": "nine",
+   "body": [
+    0,
+    0,
+    70,
+    70
+   ],
+   "border": [
+    34,
+    34,
+    34,
+    34
+   ],
+   "pad": 26,
+   "of": "moves_pill_pale",
+   "elev": "control",
+   "ds": 0.24823
+  },
+  "node_bill__control": {
+   "page": 0,
+   "rect": [
+    1150,
+    1935,
+    74,
+    77
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    74,
+    77
+   ],
+   "pad": 34,
+   "of": "node_bill",
+   "elev": "control",
+   "ds": 0.25
+  },
+  "node_copper__control": {
+   "page": 0,
+   "rect": [
+    1230,
+    1935,
+    74,
+    77
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    74,
+    77
+   ],
+   "pad": 34,
+   "of": "node_copper",
+   "elev": "control",
+   "ds": 0.25
+  },
+  "node_current__control": {
+   "page": 0,
+   "rect": [
+    614,
+    1935,
+    82,
+    86
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    82,
+    86
+   ],
+   "pad": 32,
+   "of": "node_current",
+   "elev": "control",
+   "ds": 0.25
+  },
+  "node_locked__control": {
+   "page": 0,
+   "rect": [
+    1310,
+    1935,
+    74,
+    77
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    74,
+    77
+   ],
+   "pad": 34,
+   "of": "node_locked",
+   "elev": "control",
+   "ds": 0.25
+  },
+  "node_quarter__control": {
+   "page": 0,
+   "rect": [
+    1390,
+    1935,
+    74,
+    77
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    74,
+    77
+   ],
+   "pad": 34,
+   "of": "node_quarter",
+   "elev": "control",
+   "ds": 0.25
+  },
+  "node_silver__control": {
+   "page": 0,
+   "rect": [
+    1470,
+    1935,
+    74,
+    77
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    74,
+    77
+   ],
+   "pad": 34,
+   "of": "node_silver",
+   "elev": "control",
+   "ds": 0.25
+  },
+  "note__paper": {
+   "page": 0,
+   "rect": [
+    1030,
+    1935,
+    114,
+    78
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    114,
+    78
+   ],
+   "pad": 18,
+   "of": "note",
+   "elev": "paper",
+   "ds": 0.25
+  },
+  "note__float": {
+   "page": 0,
+   "rect": [
+    804,
+    1935,
+    118,
+    82
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    118,
+    82
+   ],
+   "pad": 26,
+   "of": "note",
+   "elev": "float",
+   "ds": 0.25
+  },
+  "note150__float": {
+   "page": 1,
+   "rect": [
+    1223,
+    1390,
+    253,
+    178
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    253,
+    178
+   ],
+   "pad": 56,
+   "of": "note150",
+   "elev": "float",
+   "ds": 0.2493
+  },
+  "note_big__float": {
+   "page": 2,
+   "rect": [
+    1481,
+    889,
+    136,
+    132
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    136,
+    132
+   ],
+   "pad": 50,
+   "of": "note_big",
+   "elev": "float",
+   "ds": 0.25
+  },
+  "note_tall__paper": {
+   "page": 0,
+   "rect": [
+    1652,
+    1935,
+    70,
+    74
+   ],
+   "kind": "nine",
+   "body": [
+    0,
+    0,
+    70,
+    74
+   ],
+   "border": [
+    14,
+    14,
+    54,
+    59
+   ],
+   "k": 0.5,
+   "pad": 16,
+   "of": "note_tall",
+   "elev": "paper",
+   "ds": 0.24832
+  },
+  "popup_frame__popup": {
+   "page": 2,
+   "rect": [
+    776,
+    1033,
+    60,
+    60
+   ],
+   "kind": "nine",
+   "body": [
+    0,
+    0,
+    60,
+    60
+   ],
+   "border": [
+    29,
+    29,
+    29,
+    29
+   ],
+   "k": 1.33333,
+   "pad": 19,
+   "of": "popup_frame",
+   "elev": "popup",
+   "ds": 0.24896
+  },
+  "price_tag__paper": {
+   "page": 0,
+   "rect": [
+    435,
+    1935,
+    71,
+    96
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    71,
+    96
+   ],
+   "pad": 14,
+   "of": "price_tag",
+   "elev": "paper",
+   "ds": 0.25131
+  },
+  "savings_pill__control": {
+   "page": 2,
+   "rect": [
+    1723,
+    1033,
+    58,
+    57
+   ],
+   "kind": "nine",
+   "body": [
+    0,
+    0,
+    58,
+    57
+   ],
+   "border": [
+    28,
+    28,
+    28,
+    28
+   ],
+   "pad": 32,
+   "of": "savings_pill",
+   "elev": "control",
+   "ds": 0.25
+  },
+  "sheet_frame__popup": {
+   "page": 1,
+   "rect": [
+    864,
+    1930,
+    68,
+    69
+   ],
+   "kind": "nine",
+   "body": [
+    0,
+    0,
+    68,
+    69
+   ],
+   "border": [
+    33,
+    34,
+    33,
+    34
+   ],
+   "k": 1.33333,
+   "pad": 17,
+   "of": "sheet_frame",
+   "elev": "popup",
+   "ds": 0.25091
+  },
+  "street_sign__paper": {
+   "page": 0,
+   "rect": [
+    1728,
+    1935,
+    114,
+    73
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    114,
+    73
+   ],
+   "pad": 19,
+   "of": "street_sign",
+   "elev": "paper",
+   "ds": 0.25086
+  },
+  "strip_left__paper": {
+   "page": 2,
+   "rect": [
+    757,
+    1164,
+    26,
+    21
+   ],
+   "kind": "nine",
+   "body": [
+    0,
+    0,
+    26,
+    21
+   ],
+   "border": [
+    12,
+    10,
+    12,
+    10
+   ],
+   "pad": 9,
+   "of": "strip_left",
+   "elev": "paper",
+   "ds": 0.25
+  },
+  "tab_coral__paper": {
+   "page": 2,
+   "rect": [
+    582,
+    1164,
+    38,
+    36
+   ],
+   "kind": "nine",
+   "body": [
+    0,
+    0,
+    38,
+    36
+   ],
+   "border": [
+    18,
+    18,
+    18,
+    18
+   ],
+   "pad": 14,
+   "of": "tab_coral",
+   "elev": "paper",
+   "ds": 0.24828
+  },
+  "tab_yellow__paper": {
+   "page": 2,
+   "rect": [
+    538,
+    1164,
+    38,
+    37
+   ],
+   "kind": "nine",
+   "body": [
+    0,
+    0,
+    38,
+    37
+   ],
+   "border": [
+    18,
+    18,
+    18,
+    18
+   ],
+   "pad": 15,
+   "of": "tab_yellow",
+   "elev": "paper",
+   "ds": 0.2517
+  },
+  "tag_body__float": {
+   "page": 2,
+   "rect": [
+    327,
+    1164,
+    46,
+    46
+   ],
+   "kind": "nine",
+   "body": [
+    0,
+    0,
+    46,
+    46
+   ],
+   "border": [
+    22,
+    22,
+    22,
+    22
+   ],
+   "pad": 43,
+   "of": "tag_body",
+   "elev": "float",
+   "ds": 0.24865
+  },
+  "tag_bubble__paper": {
+   "page": 0,
+   "rect": [
+    1848,
+    1935,
+    113,
+    73
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    113,
+    73
+   ],
+   "pad": 19,
+   "of": "tag_bubble",
+   "elev": "paper",
+   "ds": 0.24915
+  },
+  "toast__paper": {
+   "page": 2,
+   "rect": [
+    1454,
+    1033,
+    59,
+    58
+   ],
+   "kind": "nine",
+   "body": [
+    0,
+    0,
+    59,
+    58
+   ],
+   "border": [
+    29,
+    29,
+    29,
+    29
+   ],
+   "pad": 25,
+   "of": "toast",
+   "elev": "paper",
+   "ds": 0.24893
+  },
+  "wish_lights": {
+   "page": 0,
+   "rect": [
+    1210,
+    997,
+    259,
+    320
+   ],
+   "kind": "plain",
+   "body": [
+    1,
+    1,
+    258,
+    319
+   ]
+  },
+  "wish_sign": {
+   "page": 0,
+   "rect": [
+    1295,
+    1323,
+    320,
+    301
+   ],
+   "kind": "plain",
+   "body": [
+    1,
+    1,
+    309,
+    299
+   ]
+  },
+  "wish_counter": {
+   "page": 0,
+   "rect": [
+    427,
+    1323,
+    192,
+    320
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    184,
+    320
+   ]
+  },
+  "wish_floor": {
+   "page": 0,
+   "rect": [
+    969,
+    1323,
+    320,
+    313
+   ],
+   "kind": "plain",
+   "body": [
+    1,
+    1,
+    311,
+    312
+   ]
+  },
+  "wish_plants": {
+   "page": 1,
+   "rect": [
+    561,
+    757,
+    320,
+    207
+   ],
+   "kind": "plain",
+   "body": [
+    1,
+    1,
+    319,
+    206
+   ]
+  },
+  "wish_runner": {
+   "page": 1,
+   "rect": [
+    1704,
+    3,
+    320,
+    241
+   ],
+   "kind": "plain",
+   "body": [
+    1,
+    1,
+    310,
+    238
+   ]
+  },
+  "wish_sconce": {
+   "page": 0,
+   "rect": [
+    3,
+    1935,
+    320,
+    104
+   ],
+   "kind": "plain",
+   "body": [
+    1,
+    1,
+    319,
+    103
+   ]
+  },
+  "wish_clock2": {
+   "page": 1,
+   "rect": [
+    591,
+    1390,
+    320,
+    182
+   ],
+   "kind": "plain",
+   "body": [
+    1,
+    1,
+    318,
+    180
+   ]
+  },
+  "wish_palm": {
+   "page": 0,
+   "rect": [
+    1475,
+    997,
+    246,
+    320
+   ],
+   "kind": "plain",
+   "body": [
+    1,
+    2,
+    234,
+    317
+   ]
+  },
+  "wish_portrait": {
+   "page": 0,
+   "rect": [
+    1727,
+    997,
+    218,
+    320
+   ],
+   "kind": "plain",
+   "body": [
+    1,
+    1,
+    208,
+    317
+   ]
+  },
+  "wish_keys": {
+   "page": 0,
+   "rect": [
+    941,
+    997,
+    263,
+    320
+   ],
+   "kind": "plain",
+   "body": [
+    1,
+    1,
+    262,
+    318
+   ]
+  },
+  "wish_lamp3": {
+   "page": 1,
+   "rect": [
+    235,
+    757,
+    320,
+    211
+   ],
+   "kind": "plain",
+   "body": [
+    1,
+    1,
+    312,
+    208
+   ]
+  },
+  "wish_dial": {
+   "page": 1,
+   "rect": [
+    1121,
+    989,
+    166,
+    199
+   ],
+   "kind": "plain",
+   "body": [
+    1,
+    1,
+    165,
+    199
+   ]
+  },
+  "wish_dial_1": {
+   "page": 1,
+   "rect": [
+    1293,
+    989,
+    162,
+    199
+   ],
+   "kind": "plain",
+   "body": [
+    1,
+    0,
+    160,
+    199
+   ]
+  },
+  "wish_fern3": {
+   "page": 0,
+   "rect": [
+    819,
+    1323,
+    144,
+    320
+   ],
+   "kind": "plain",
+   "body": [
+    1,
+    1,
+    136,
+    319
+   ]
+  },
+  "wish_plaque3": {
+   "page": 0,
+   "rect": [
+    217,
+    1323,
+    204,
+    320
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    204,
+    319
+   ]
+  },
+  "wish_scales": {
+   "page": 0,
+   "rect": [
+    3,
+    1323,
+    208,
+    320
+   ],
+   "kind": "plain",
+   "body": [
+    1,
+    1,
+    202,
+    318
+   ]
+  },
+  "wish_lamp4": {
+   "page": 0,
+   "rect": [
+    3,
+    997,
+    309,
+    320
+   ],
+   "kind": "plain",
+   "body": [
+    2,
+    1,
+    301,
+    318
+   ]
+  },
+  "wish_wheel": {
+   "page": 0,
+   "rect": [
+    318,
+    997,
+    306,
+    320
+   ],
+   "kind": "plain",
+   "body": [
+    1,
+    1,
+    300,
+    319
+   ]
+  },
+  "wish_plant4": {
+   "page": 0,
+   "rect": [
+    1621,
+    1323,
+    320,
+    290
+   ],
+   "kind": "plain",
+   "body": [
+    1,
+    1,
+    315,
+    288
+   ]
+  },
+  "wish_crest": {
+   "page": 0,
+   "rect": [
+    625,
+    1323,
+    188,
+    320
+   ],
+   "kind": "plain",
+   "body": [
+    3,
+    3,
+    184,
+    316
+   ]
+  },
+  "wish_crest__thumb": {
+   "page": 2,
+   "rect": [
+    1155,
+    889,
+    320,
+    132
+   ],
+   "kind": "plain",
+   "body": [
+    1,
+    1,
+    316,
+    131
+   ]
+  },
+  "coin_01_flip_01": {
+   "page": 2,
+   "rect": [
+    1604,
+    3,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_01_flip_02": {
+   "page": 2,
+   "rect": [
+    1750,
+    3,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_01_flip_03": {
+   "page": 2,
+   "rect": [
+    1896,
+    3,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_01_flip_04": {
+   "page": 2,
+   "rect": [
+    3,
+    159,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_01_flip_05": {
+   "page": 2,
+   "rect": [
+    149,
+    159,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_01_flip_06": {
+   "page": 2,
+   "rect": [
+    295,
+    159,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_01_flip_07": {
+   "page": 2,
+   "rect": [
+    441,
+    159,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_01_flip_08": {
+   "page": 2,
+   "rect": [
+    587,
+    159,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_01_flip_09": {
+   "page": 2,
+   "rect": [
+    733,
+    159,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_01_flip_10": {
+   "page": 2,
+   "rect": [
+    879,
+    159,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_01_flip_11": {
+   "page": 2,
+   "rect": [
+    1025,
+    159,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_01_flip_12": {
+   "page": 2,
+   "rect": [
+    1171,
+    159,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_01_spin_01": {
+   "page": 2,
+   "rect": [
+    1317,
+    159,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_01_spin_02": {
+   "page": 2,
+   "rect": [
+    1463,
+    159,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_01_spin_03": {
+   "page": 2,
+   "rect": [
+    1609,
+    159,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_01_spin_04": {
+   "page": 2,
+   "rect": [
+    1755,
+    159,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_01_spin_05": {
+   "page": 2,
+   "rect": [
+    1901,
+    159,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_01_spin_06": {
+   "page": 2,
+   "rect": [
+    3,
+    305,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_05_flip_01": {
+   "page": 2,
+   "rect": [
+    149,
+    305,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_05_flip_02": {
+   "page": 2,
+   "rect": [
+    295,
+    305,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_05_flip_03": {
+   "page": 2,
+   "rect": [
+    441,
+    305,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_05_flip_04": {
+   "page": 2,
+   "rect": [
+    587,
+    305,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_05_flip_05": {
+   "page": 2,
+   "rect": [
+    733,
+    305,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_05_flip_06": {
+   "page": 2,
+   "rect": [
+    879,
+    305,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_05_flip_07": {
+   "page": 2,
+   "rect": [
+    1025,
+    305,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_05_flip_08": {
+   "page": 2,
+   "rect": [
+    1171,
+    305,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_05_flip_09": {
+   "page": 2,
+   "rect": [
+    1317,
+    305,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_05_flip_10": {
+   "page": 2,
+   "rect": [
+    1463,
+    305,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_05_flip_11": {
+   "page": 2,
+   "rect": [
+    1609,
+    305,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_05_flip_12": {
+   "page": 2,
+   "rect": [
+    1755,
+    305,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_05_spin_01": {
+   "page": 2,
+   "rect": [
+    1901,
+    305,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_05_spin_02": {
+   "page": 2,
+   "rect": [
+    3,
+    451,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_05_spin_03": {
+   "page": 2,
+   "rect": [
+    149,
+    451,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_05_spin_04": {
+   "page": 2,
+   "rect": [
+    295,
+    451,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_05_spin_05": {
+   "page": 2,
+   "rect": [
+    441,
+    451,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_05_spin_06": {
+   "page": 2,
+   "rect": [
+    587,
+    451,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_10_flip_01": {
+   "page": 2,
+   "rect": [
+    733,
+    451,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_10_flip_02": {
+   "page": 2,
+   "rect": [
+    879,
+    451,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_10_flip_03": {
+   "page": 2,
+   "rect": [
+    1025,
+    451,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_10_flip_04": {
+   "page": 2,
+   "rect": [
+    1171,
+    451,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_10_flip_05": {
+   "page": 2,
+   "rect": [
+    1317,
+    451,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_10_flip_06": {
+   "page": 2,
+   "rect": [
+    1463,
+    451,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_10_flip_07": {
+   "page": 2,
+   "rect": [
+    1609,
+    451,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_10_flip_08": {
+   "page": 2,
+   "rect": [
+    1755,
+    451,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_10_flip_09": {
+   "page": 2,
+   "rect": [
+    1901,
+    451,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_10_flip_10": {
+   "page": 2,
+   "rect": [
+    3,
+    597,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_10_flip_11": {
+   "page": 2,
+   "rect": [
+    149,
+    597,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_10_flip_12": {
+   "page": 2,
+   "rect": [
+    295,
+    597,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_10_spin_01": {
+   "page": 2,
+   "rect": [
+    441,
+    597,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_10_spin_02": {
+   "page": 2,
+   "rect": [
+    587,
+    597,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_10_spin_03": {
+   "page": 2,
+   "rect": [
+    733,
+    597,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_10_spin_04": {
+   "page": 2,
+   "rect": [
+    879,
+    597,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_10_spin_05": {
+   "page": 2,
+   "rect": [
+    1025,
+    597,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_10_spin_06": {
+   "page": 2,
+   "rect": [
+    1171,
+    597,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_25_flip_01": {
+   "page": 2,
+   "rect": [
+    1317,
+    597,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_25_flip_02": {
+   "page": 2,
+   "rect": [
+    1463,
+    597,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_25_flip_03": {
+   "page": 2,
+   "rect": [
+    1609,
+    597,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_25_flip_04": {
+   "page": 2,
+   "rect": [
+    1755,
+    597,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_25_flip_05": {
+   "page": 2,
+   "rect": [
+    1901,
+    597,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_25_flip_06": {
+   "page": 2,
+   "rect": [
+    3,
+    743,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_25_flip_07": {
+   "page": 2,
+   "rect": [
+    149,
+    743,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_25_flip_08": {
+   "page": 2,
+   "rect": [
+    295,
+    743,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_25_flip_09": {
+   "page": 2,
+   "rect": [
+    441,
+    743,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_25_flip_10": {
+   "page": 2,
+   "rect": [
+    587,
+    743,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_25_flip_11": {
+   "page": 2,
+   "rect": [
+    733,
+    743,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_25_flip_12": {
+   "page": 2,
+   "rect": [
+    879,
+    743,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_25_spin_01": {
+   "page": 2,
+   "rect": [
+    1025,
+    743,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_25_spin_02": {
+   "page": 2,
+   "rect": [
+    1171,
+    743,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_25_spin_03": {
+   "page": 2,
+   "rect": [
+    1317,
+    743,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_25_spin_04": {
+   "page": 2,
+   "rect": [
+    1463,
+    743,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_25_spin_05": {
+   "page": 2,
+   "rect": [
+    1609,
+    743,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  },
+  "coin_25_spin_06": {
+   "page": 2,
+   "rect": [
+    1755,
+    743,
+    140,
+    140
+   ],
+   "kind": "plain",
+   "body": [
+    0,
+    0,
+    140,
+    140
+   ]
+  }
+ },
+ "backgrounds": {
+  "bg_play": {
+   "w": 1179,
+   "h": 2556,
+   "crop_top": 0.0,
+   "src": "design/gen12/bg-play-1179x2556.png"
+  },
+  "bg_home": {
+   "w": 1179,
+   "h": 2556,
+   "crop_top": 0.0,
+   "src": "design/gen13/room2-1179x2556.png",
+   "busy": [
+    "463221111111111111111111",
+    "554444443444333333333333",
+    "562111111111111111111111",
+    "973100000000000000000001",
+    "864200000000000000000001",
+    "664200000000000000000000",
+    "374200000000000000000000",
+    "364200000000000000000000",
+    "364200000000000000000000",
+    "364200000000000000059995",
+    "564433330000000000079676",
+    "464987384443000000079996",
+    "464916492237000000079999",
+    "364884493247000000076595",
+    "364645799897000000074961",
+    "464655999677000000079999",
+    "664788879986000000079577",
+    "664210044200000000079766",
+    "865201355300000000079996",
+    "785214988100000000076486",
+    "759978999865510000076496",
+    "976223223222721000079399",
+    "987002002100721000077797",
+    "978002002100711000176665",
+    "979102002100711000174386",
+    "889444334444811000174879",
+    "879976666669544333376257",
+    "799777766769755544477326",
+    "579987788754422111122315",
+    "286677666642111111121145",
+    "555899886777777761112836",
+    "537865555555555585112645",
+    "568511111111010485111375",
+    "278410011111111455411256",
+    "367311111111111138511136",
+    "775666666666666659421126",
+    "899999999999999999751115",
+    "111111111111111111111111",
+    "111111111111111111111111",
+    "111111111111111111111111",
+    "111111111111111111111111",
+    "111111111111111111111111",
+    "111121111111111111111111",
+    "111111111111111111111111",
+    "111111111111111111111111",
+    "111111111111111111111111",
+    "111211111111111111111111",
+    "111111111112111111111011",
+    "111111111111111111111111",
+    "111111111111111111111111",
+    "111111111111111111111111",
+    "111111111111111111111111"
+   ]
+  },
+  "bg_place2": {
+   "w": 1179,
+   "h": 2454,
+   "crop_top": 0.03990610328638498,
+   "src": "design/gen13/place-balcony-1179x2556.png",
+   "busy": [
+    "996910000000000000000006",
+    "999790000000000000000005",
+    "999899200000000000000091",
+    "989899100000000000000097",
+    "949879100000000000000095",
+    "579999200000000000000091",
+    "465999200110000000000098",
+    "959999467664000000000096",
+    "959999867566761687267798",
+    "968999457669769776855597",
+    "936999455555576775556697",
+    "977398465666556866333597",
+    "799999655677889996344498",
+    "526799889879898776333599",
+    "406784638525327361364236",
+    "406982436127238240152224",
+    "405432699999875961477423",
+    "405533243444433552455415",
+    "405345510000245343553416",
+    "406234311111133153553525",
+    "416465755444454433332246",
+    "447674555544651111112225",
+    "475566544455433421111114",
+    "443455544565664432221113",
+    "434555555545556433231123",
+    "111433333333334442122123",
+    "112444445444454433111111",
+    "114433344334335533112211",
+    "435344454344454444111111",
+    "453343344443433334341111",
+    "253333334333222233445211",
+    "331221113211111111223631",
+    "434333333333333333333344",
+    "777777777767666666633434",
+    "311112221243433311213321",
+    "411111222333333321121111",
+    "311111123332333232111111",
+    "222222233333232322212211",
+    "112222232122123211111111",
+    "222222111111111111112211",
+    "222111222222111111112111",
+    "111111111221111112111111",
+    "111222122112212211112211",
+    "112111111111111111111111",
+    "111111111111111111111111",
+    "222222222222222221222211",
+    "111121111111111111111111",
+    "222222222222222222222222",
+    "111111111111111101111111",
+    "221111111111112112211111",
+    "222222222222222222222222",
+    "111111111111111111111101"
+   ]
+  },
+  "bg_place3": {
+   "w": 1179,
+   "h": 2556,
+   "crop_top": 0.0,
+   "src": "design/gen14/place-studio2-1179x2556.png",
+   "busy": [
+    "111111111111111111111112",
+    "444444444444444444444453",
+    "100000000000000000000011",
+    "000000000000000000000001",
+    "000000000000000000000001",
+    "000000000002333334330001",
+    "100000000004777776681111",
+    "400000000003211122241112",
+    "541000000003211211231148",
+    "421000000004101200141277",
+    "444751165314444444451267",
+    "777895698334661411151266",
+    "586696999565632421151267",
+    "576486666885977645751275",
+    "354441111224975567861221",
+    "442510000004998388871221",
+    "441100000004899688781221",
+    "763200000005999589971221",
+    "974200000006777777783131",
+    "997511111101111111110131",
+    "669665666919999999970131",
+    "898777785517779899980131",
+    "948999425317599598791131",
+    "866897717419999999991121",
+    "752167707419999697381121",
+    "745677537439159796183331",
+    "744367437637457664374353",
+    "866674326422222222222124",
+    "642253464475543111111212",
+    "322242255536553432111211",
+    "554112444354434543222121",
+    "455432353322443332222221",
+    "243342222322223432332222",
+    "112533233222233323332323",
+    "111899999999999999999998",
+    "221111101111111011011101",
+    "222112111111111111111111",
+    "221121212222212211111111",
+    "111111111111111111111111",
+    "111111111111111111112111",
+    "111111111111111111111111",
+    "111111111111111111111111",
+    "111111111111111111111111",
+    "111111111111111111111111",
+    "111211111111111111111111",
+    "111111111111111111111121",
+    "111111111101111111111111",
+    "111121111111111111111111",
+    "011111111111111111111111",
+    "111111111112111121111111",
+    "111112211112111111111111",
+    "111111111110111111111111"
+   ]
+  },
+  "bg_place4": {
+   "w": 1179,
+   "h": 2556,
+   "crop_top": 0.0,
+   "src": "design/gen14/place-getaway2-1179x2556.png",
+   "busy": [
+    "331111111111111111111111",
+    "452211111111111111111111",
+    "355555445455444454545555",
+    "245211111111111111112122",
+    "235567653222222222111113",
+    "524799667201100012110002",
+    "983699873111111344641111",
+    "669669952111111211221165",
+    "787755971111111111444898",
+    "768697541111353278437977",
+    "978697644768535623686969",
+    "988696543444444567586659",
+    "988595565466677753774699",
+    "997599588777689545856799",
+    "987596543223445333633587",
+    "997595443232233454343236",
+    "987595443122322445553336",
+    "977595575321111113455445",
+    "986594585577262261227955",
+    "418746798756384482325497",
+    "428752699757441125955599",
+    "756311599956611116566599",
+    "535311599965622247666699",
+    "535317976394555667744589",
+    "536336899567999999878699",
+    "545432229548999998879799",
+    "536866769748888888769487",
+    "536754697698666676667766",
+    "536741766955565556654223",
+    "546635564344444433444422",
+    "625623452222233433222222",
+    "406743554422222111111111",
+    "436645973445421222222222",
+    "565245555444332222222222",
+    "852234556521223222222211",
+    "643324432333222231211112",
+    "643431223343222222222221",
+    "445432222223322223222222",
+    "324432222222222222222222",
+    "343232211122111122221111",
+    "112322222222222221112122",
+    "233222223222232222223321",
+    "221121232211112222112121",
+    "211211111222111111111111",
+    "332111111111111111122111",
+    "222222222222222222112222",
+    "222222222111222111112331",
+    "333334533223333223233333",
+    "111112322111111111211111",
+    "443334444333344443443334",
+    "212112111111111111123211",
+    "111111111111111122111111"
+   ]
+  },
+  "bg_map_1": {
+   "w": 1179,
+   "h": 2556,
+   "crop_top": 0.0,
+   "src": "design/gen13/map/map-tile-1.png",
+   "path": [
+    0.5,
+    0.5001,
+    0.5005,
+    0.5009,
+    0.5011,
+    0.501,
+    0.5007,
+    0.5005,
+    0.5003,
+    0.5001,
+    0.4998,
+    0.4993,
+    0.4988,
+    0.498,
+    0.4972,
+    0.4963,
+    0.4955,
+    0.4948,
+    0.4944,
+    0.4944,
+    0.4948,
+    0.4959,
+    0.4977,
+    0.4998,
+    0.5017,
+    0.5026,
+    0.5016,
+    0.4983,
+    0.4937,
+    0.489,
+    0.4855,
+    0.4844,
+    0.4855,
+    0.4888,
+    0.4945,
+    0.5034,
+    0.5155,
+    0.5306,
+    0.5477,
+    0.5649,
+    0.5798,
+    0.5901,
+    0.5937,
+    0.5889,
+    0.5776,
+    0.5616,
+    0.5433,
+    0.5248,
+    0.5073,
+    0.4917,
+    0.479,
+    0.4702,
+    0.465,
+    0.4635,
+    0.4656,
+    0.4715,
+    0.4798,
+    0.4893,
+    0.499,
+    0.5076,
+    0.5141,
+    0.5145,
+    0.5082,
+    0.5015
+   ]
+  },
+  "bg_map_2": {
+   "w": 1179,
+   "h": 2556,
+   "crop_top": 0.0,
+   "src": "design/gen13/map/map-tile-2.png",
+   "path": [
+    0.5003,
+    0.5012,
+    0.5023,
+    0.5032,
+    0.5036,
+    0.5036,
+    0.5034,
+    0.5031,
+    0.5027,
+    0.5025,
+    0.5022,
+    0.5016,
+    0.5003,
+    0.4983,
+    0.4955,
+    0.4924,
+    0.4897,
+    0.4879,
+    0.4874,
+    0.4886,
+    0.4908,
+    0.4937,
+    0.497,
+    0.5009,
+    0.5054,
+    0.5107,
+    0.5168,
+    0.5242,
+    0.5325,
+    0.5409,
+    0.5482,
+    0.5527,
+    0.5548,
+    0.5554,
+    0.5554,
+    0.5544,
+    0.5496,
+    0.5384,
+    0.5198,
+    0.4969,
+    0.4761,
+    0.4627,
+    0.4599,
+    0.4682,
+    0.4815,
+    0.4943,
+    0.5014,
+    0.5002,
+    0.4945,
+    0.4888,
+    0.4872,
+    0.4925,
+    0.5025,
+    0.5144,
+    0.5257,
+    0.5342,
+    0.5399,
+    0.5429,
+    0.544,
+    0.5433,
+    0.5395,
+    0.5274,
+    0.5114,
+    0.5018
+   ]
+  },
+  "bg_map_3": {
+   "w": 1179,
+   "h": 2556,
+   "crop_top": 0.0,
+   "src": "design/gen13/map/map-tile-3.png",
+   "path": [
+    0.4999,
+    0.4999,
+    0.5009,
+    0.5026,
+    0.5037,
+    0.5042,
+    0.5041,
+    0.5038,
+    0.5035,
+    0.5033,
+    0.5031,
+    0.5026,
+    0.502,
+    0.5013,
+    0.5005,
+    0.4999,
+    0.4995,
+    0.4991,
+    0.4989,
+    0.4988,
+    0.4991,
+    0.5,
+    0.5015,
+    0.5042,
+    0.5078,
+    0.5123,
+    0.5178,
+    0.5244,
+    0.5318,
+    0.5396,
+    0.547,
+    0.5525,
+    0.5558,
+    0.5563,
+    0.554,
+    0.5487,
+    0.5403,
+    0.5278,
+    0.5108,
+    0.4902,
+    0.4703,
+    0.4554,
+    0.45,
+    0.4567,
+    0.4723,
+    0.4926,
+    0.5131,
+    0.5309,
+    0.5464,
+    0.5607,
+    0.5748,
+    0.5885,
+    0.6,
+    0.6075,
+    0.6102,
+    0.608,
+    0.602,
+    0.593,
+    0.5817,
+    0.5692,
+    0.5548,
+    0.5336,
+    0.5126,
+    0.5018
+   ]
+  }
+ },
+ "places": [
+  {
+   "room": 1,
+   "bg": "bg_home",
+   "items": {
+    "lights": [
+     {
+      "sprite": "wish_lights",
+      "nx": 0.0339,
+      "ny": 0.5458,
+      "nh": 0.266,
+      "nw": 0.4661
+     }
+    ],
+    "sign": [
+     {
+      "sprite": "wish_sign",
+      "nx": 0.4478,
+      "ny": 0.3975,
+      "nh": 0.0646,
+      "nw": 0.1446
+     }
+    ],
+    "counter": [
+     {
+      "sprite": "wish_counter",
+      "nx": 0.7846,
+      "ny": 0.6651,
+      "nh": 0.2426,
+      "nw": 0.3024
+     }
+    ],
+    "floor": [
+     {
+      "sprite": "wish_floor",
+      "nx": 0.1993,
+      "ny": 0.716,
+      "nh": 0.2347,
+      "nw": 0.5073
+     }
+    ],
+    "plants": [
+     {
+      "sprite": "wish_plants",
+      "nx": 0.6785,
+      "ny": 0.5446,
+      "nh": 0.1839,
+      "nw": 0.6184
+     }
+    ]
+   }
+  },
+  {
+   "room": 2,
+   "bg": "bg_place2",
+   "items": {
+    "runner": [
+     {
+      "sprite": "wish_runner",
+      "nx": 0.2799,
+      "ny": 0.4006,
+      "nh": 0.0611,
+      "nw": 0.1659
+     }
+    ],
+    "sconce": [
+     {
+      "sprite": "wish_sconce",
+      "nx": 0.5878,
+      "ny": 0.1031,
+      "nh": 0.0933,
+      "nw": 0.6055
+     }
+    ],
+    "clock2": [
+     {
+      "sprite": "wish_clock2",
+      "nx": 0.2697,
+      "ny": 0.5697,
+      "nh": 0.1304,
+      "nw": 0.4807
+     }
+    ],
+    "palm": [
+     {
+      "sprite": "wish_palm",
+      "nx": 0.8906,
+      "ny": 0.4311,
+      "nh": 0.11,
+      "nw": 0.1694
+     }
+    ],
+    "portrait": [
+     {
+      "sprite": "wish_portrait",
+      "nx": 0.6972,
+      "ny": 0.7062,
+      "nh": 0.2486,
+      "nw": 0.3389
+     }
+    ]
+   }
+  },
+  {
+   "room": 3,
+   "bg": "bg_place3",
+   "items": {
+    "keys": [
+     {
+      "sprite": "wish_keys",
+      "nx": 0.3393,
+      "ny": 0.3932,
+      "nh": 0.1174,
+      "nw": 0.2095
+     }
+    ],
+    "lamp3": [
+     {
+      "sprite": "wish_lamp3",
+      "nx": 0.6404,
+      "ny": 0.3881,
+      "nh": 0.0344,
+      "nw": 0.1121
+     }
+    ],
+    "dial": [
+     {
+      "sprite": "wish_dial",
+      "nx": 0.5191,
+      "ny": 0.3889,
+      "nh": 0.0587,
+      "nw": 0.1054
+     },
+     {
+      "sprite": "wish_dial_1",
+      "nx": 0.7617,
+      "ny": 0.3889,
+      "nh": 0.0587,
+      "nw": 0.1017
+     }
+    ],
+    "fern3": [
+     {
+      "sprite": "wish_fern3",
+      "nx": 0.1484,
+      "ny": 0.6749,
+      "nh": 0.2074,
+      "nw": 0.1908
+     }
+    ],
+    "plaque3": [
+     {
+      "sprite": "wish_plaque3",
+      "nx": 0.8863,
+      "ny": 0.7218,
+      "nh": 0.2465,
+      "nw": 0.3417
+     }
+    ]
+   },
+   "zoom": 1.1
+  },
+  {
+   "room": 4,
+   "bg": "bg_place4",
+   "items": {
+    "scales": [
+     {
+      "sprite": "wish_scales",
+      "nx": 0.1187,
+      "ny": 0.7042,
+      "nh": 0.1487,
+      "nw": 0.2044
+     }
+    ],
+    "lamp4": [
+     {
+      "sprite": "wish_lamp4",
+      "nx": 0.2163,
+      "ny": 0.5156,
+      "nh": 0.0587,
+      "nw": 0.12
+     }
+    ],
+    "wheel": [
+     {
+      "sprite": "wish_wheel",
+      "nx": 0.4623,
+      "ny": 0.7199,
+      "nh": 0.1839,
+      "nw": 0.3748
+     }
+    ],
+    "plant4": [
+     {
+      "sprite": "wish_plant4",
+      "nx": 0.8651,
+      "ny": 0.6103,
+      "nh": 0.1174,
+      "nw": 0.2784
+     }
+    ],
+    "crest": [
+     {
+      "sprite": "wish_crest",
+      "nx": 0.7795,
+      "ny": 0.4585,
+      "nh": 0.1573,
+      "nw": 0.1972
+     }
+    ]
+   }
+  }
+ ],
+ "map": {
+  "tiles": [
+   "bg_map_1",
+   "bg_map_2",
+   "bg_map_3"
+  ],
+  "spacing": 0.12,
+  "zigzag": 0.0
+ },
+ "coins": {
+  "diameter": {
+   "1": 0.74,
+   "5": 0.8,
+   "10": 0.68,
+   "25": 0.9
+  },
+  "anims": {
+   "coin_01_flip": {
+    "frames": [
+     "coin_01_flip_01",
+     "coin_01_flip_02",
+     "coin_01_flip_03",
+     "coin_01_flip_04",
+     "coin_01_flip_05",
+     "coin_01_flip_06",
+     "coin_01_flip_07",
+     "coin_01_flip_08",
+     "coin_01_flip_09",
+     "coin_01_flip_10",
+     "coin_01_flip_11",
+     "coin_01_flip_12"
+    ],
+    "ms": [
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     42,
+     50,
+     50,
+     58,
+     0
+    ],
+    "canvas_cells": 1.25,
+    "loop": false
+   },
+   "coin_01_spin": {
+    "frames": [
+     "coin_01_spin_01",
+     "coin_01_spin_02",
+     "coin_01_spin_03",
+     "coin_01_spin_04",
+     "coin_01_spin_05",
+     "coin_01_spin_06"
+    ],
+    "ms": [
+     33,
+     33,
+     33,
+     33,
+     33,
+     33
+    ],
+    "canvas_cells": 1.25,
+    "loop": true
+   },
+   "coin_05_flip": {
+    "frames": [
+     "coin_05_flip_01",
+     "coin_05_flip_02",
+     "coin_05_flip_03",
+     "coin_05_flip_04",
+     "coin_05_flip_05",
+     "coin_05_flip_06",
+     "coin_05_flip_07",
+     "coin_05_flip_08",
+     "coin_05_flip_09",
+     "coin_05_flip_10",
+     "coin_05_flip_11",
+     "coin_05_flip_12"
+    ],
+    "ms": [
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     42,
+     50,
+     50,
+     58,
+     0
+    ],
+    "canvas_cells": 1.25,
+    "loop": false
+   },
+   "coin_05_spin": {
+    "frames": [
+     "coin_05_spin_01",
+     "coin_05_spin_02",
+     "coin_05_spin_03",
+     "coin_05_spin_04",
+     "coin_05_spin_05",
+     "coin_05_spin_06"
+    ],
+    "ms": [
+     33,
+     33,
+     33,
+     33,
+     33,
+     33
+    ],
+    "canvas_cells": 1.25,
+    "loop": true
+   },
+   "coin_10_flip": {
+    "frames": [
+     "coin_10_flip_01",
+     "coin_10_flip_02",
+     "coin_10_flip_03",
+     "coin_10_flip_04",
+     "coin_10_flip_05",
+     "coin_10_flip_06",
+     "coin_10_flip_07",
+     "coin_10_flip_08",
+     "coin_10_flip_09",
+     "coin_10_flip_10",
+     "coin_10_flip_11",
+     "coin_10_flip_12"
+    ],
+    "ms": [
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     42,
+     50,
+     50,
+     58,
+     0
+    ],
+    "canvas_cells": 1.25,
+    "loop": false
+   },
+   "coin_10_spin": {
+    "frames": [
+     "coin_10_spin_01",
+     "coin_10_spin_02",
+     "coin_10_spin_03",
+     "coin_10_spin_04",
+     "coin_10_spin_05",
+     "coin_10_spin_06"
+    ],
+    "ms": [
+     33,
+     33,
+     33,
+     33,
+     33,
+     33
+    ],
+    "canvas_cells": 1.25,
+    "loop": true
+   },
+   "coin_25_flip": {
+    "frames": [
+     "coin_25_flip_01",
+     "coin_25_flip_02",
+     "coin_25_flip_03",
+     "coin_25_flip_04",
+     "coin_25_flip_05",
+     "coin_25_flip_06",
+     "coin_25_flip_07",
+     "coin_25_flip_08",
+     "coin_25_flip_09",
+     "coin_25_flip_10",
+     "coin_25_flip_11",
+     "coin_25_flip_12"
+    ],
+    "ms": [
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     42,
+     50,
+     50,
+     58,
+     0
+    ],
+    "canvas_cells": 1.25,
+    "loop": false
+   },
+   "coin_25_spin": {
+    "frames": [
+     "coin_25_spin_01",
+     "coin_25_spin_02",
+     "coin_25_spin_03",
+     "coin_25_spin_04",
+     "coin_25_spin_05",
+     "coin_25_spin_06"
+    ],
+    "ms": [
+     33,
+     33,
+     33,
+     33,
+     33,
+     33
+    ],
+    "canvas_cells": 1.25,
+    "loop": true
+   }
+  }
+ },
+ "sources": {
+  "badge": "design/screens2/sprites/badge.png",
+  "bill": "design/gen11/sprites/money/01.png",
+  "bill_fly": "design/gen11/sprites/money/02.png",
+  "board_frame": "design/sprites2/board/board_frame.png",
+  "box": "design/gen11/sprites/blockers/05.png",
+  "box_torn": "design/gen11/sprites/blockers/06.png",
+  "btn_blue": "design/screens2/sprites/btn_blue.png",
+  "btn_blue_pressed": "design/screens2/sprites/btn_blue_pressed.png",
+  "btn_disabled": "design/screens2/sprites/btn_disabled.png",
+  "btn_green": "design/screens2/sprites/btn_green.png",
+  "btn_green_pressed": "design/screens2/sprites/btn_green_pressed.png",
+  "btn_white": "Tools/art-generated/btn_flat.png",
+  "btn_white_pressed": "Tools/art-generated/btn_flat_pressed.png",
+  "burst_01": "design/gen13/sprites/burst/01.png",
+  "burst_02": "design/gen13/sprites/burst/02.png",
+  "burst_03": "design/gen13/sprites/burst/03.png",
+  "burst_04": "design/gen13/sprites/burst/04.png",
+  "burst_05": "design/gen13/sprites/burst/05.png",
+  "burst_06": "design/gen13/sprites/burst/06.png",
+  "burst_07": "design/gen13/sprites/burst/07.png",
+  "burst_08": "design/gen13/sprites/burst/08.png",
+  "card_row": "design/gen12/sprites/panels2/03.png",
+  "close": "design/screens2/sprites/close.png",
+  "coach_bubble": "design/screens2/sprites/coach_bubble.png",
+  "coin_01": "design/sprites2/coins/coin_01.png",
+  "coin_05": "design/sprites2/coins/coin_05.png",
+  "coin_10": "design/sprites2/coins/coin_10.png",
+  "coin_25": "design/sprites2/coins/coin_25.png",
+  "confetti_03": "design/gen11/sprites/confetti/03.png",
+  "confetti_04": "design/gen11/sprites/confetti/04.png",
+  "confetti_05": "design/gen11/sprites/confetti/05.png",
+  "confetti_06": "design/gen11/sprites/confetti/06.png",
+  "confetti_07": "design/gen11/sprites/confetti/07.png",
+  "confetti_08": "design/gen11/sprites/confetti/08.png",
+  "confetti_09": "design/gen11/sprites/confetti/09.png",
+  "confetti_10": "design/gen11/sprites/confetti/10.png",
+  "confetti_11": "design/gen11/sprites/confetti/11.png",
+  "confetti_12": "design/gen11/sprites/confetti/12.png",
+  "confetti_13": "design/gen11/sprites/confetti/13.png",
+  "confetti_14": "design/gen11/sprites/confetti/14.png",
+  "confetti_15": "design/gen11/sprites/confetti/15.png",
+  "confetti_16": "design/gen11/sprites/confetti/16.png",
+  "confetti_17": "design/gen11/sprites/confetti/17.png",
+  "confetti_18": "design/gen11/sprites/confetti/18.png",
+  "confetti_19": "design/gen11/sprites/confetti/19.png",
+  "confetti_20": "design/gen11/sprites/confetti/20.png",
+  "confetti_21": "design/gen11/sprites/confetti/21.png",
+  "confetti_22": "design/gen11/sprites/confetti/22.png",
+  "counter": "design/screens2/sprites/counter.png",
+  "dot": "design/screens2/sprites/dot.png",
+  "gap": "design/gen11/sprites/blockers/07.png",
+  "goal_card": "design/gen12/sprites/paper2/01.png",
+  "goal_tile": "design/gen12/sprites/paper2/05.png",
+  "hand_point": "design/gen11/sprites/hand/01.png",
+  "hand_press": "design/gen11/sprites/hand/02.png",
+  "here_tab": "design/gen12/sprites/paper2/04.png",
+  "icon_check": "design/sprites2/icons/icon_check.png",
+  "icon_home": "design/sprites2/icons/icon_home.png",
+  "icon_left": "design/sprites2/icons/icon_left.png",
+  "icon_lock": "design/sprites2/icons/icon_lock.png",
+  "icon_pause": "design/sprites2/icons/icon_pause.png",
+  "icon_restart": "design/sprites2/icons/icon_restart.png",
+  "icon_right": "design/sprites2/icons/icon_right.png",
+  "icon_settings": "design/sprites2/icons/icon_settings.png",
+  "icon_undo": "design/sprites2/icons/icon_undo.png",
+  "iou": "design/gen14/sprites/iou2/01-iou.png",
+  "iou_paid": "design/gen14/sprites/iou2/03-paid.png",
+  "jar_1": "design/gen12/sprites/jar6/01.png",
+  "jar_2": "design/gen12/sprites/jar6/02.png",
+  "jar_3": "design/gen12/sprites/jar6/03.png",
+  "jar_4": "design/gen12/sprites/jar6/04.png",
+  "jar_5": "design/gen12/sprites/jar6/05.png",
+  "jar_6": "design/gen12/sprites/jar6/06.png",
+  "jar_hero": "design/gen12/sprites/jar-hero/01.png",
+  "jar_label": "design/gen12/sprites/paper2/03.png",
+  "moves_pill": "design/gen12/sprites/controls2/03.png",
+  "moves_pill_low": "design/gen12/sprites/controls2/02.png",
+  "moves_pill_pale": "design/gen12/sprites/controls2/01.png",
+  "node_bill": "design/gen11/sprites/map-nodes/04.png",
+  "node_copper": "design/gen11/sprites/map-nodes/01.png",
+  "node_current": "design/gen11/sprites/map-nodes/05.png",
+  "node_locked": "design/gen11/sprites/map-nodes/07.png",
+  "node_padlock": "design/gen11/sprites/map-nodes/08.png",
+  "node_pulse": "design/gen11/sprites/map-nodes/06.png",
+  "node_quarter": "design/gen11/sprites/map-nodes/03.png",
+  "node_silver": "design/gen11/sprites/map-nodes/02.png",
+  "note": "design/screens2/sprites/note.png",
+  "note150": "design/gen14/sprites/note/note-150.png",
+  "note_big": "design/screens2/sprites/note_big.png",
+  "note_tall": "design/gen14/sprites/note/note-130.png",
+  "obj_bill": "design/gen12/sprites/icons-obj2/02.png",
+  "obj_box": "design/gen11/sprites/icons-objects/09.png",
+  "obj_calendar": "design/gen12/sprites/icons-obj2/04.png",
+  "obj_coinstack": "design/gen12/sprites/icons-obj2/06.png",
+  "obj_iou": "design/gen14/sprites/iou2/02-iou-icon.png",
+  "obj_jar": "design/gen12/sprites/jar6/04.png",
+  "obj_key": "design/gen12/sprites/icons-obj2/07.png",
+  "obj_map": "design/gen12/sprites/icons-obj2/03.png",
+  "obj_wishlist": "design/gen12/sprites/icons-obj2/05.png",
+  "paid_stamp": "design/gen12/sprites/stamp/01.png",
+  "paid_stamp_flat": "design/gen12/sprites/stamp/02.png",
+  "popup_frame": "design/gen12/sprites/panels2/01.png",
+  "price_tag": "design/screens2/sprites/price_tag.png",
+  "progress_fill": "design/sprites2/ui/progress_fill.png",
+  "progress_track": "design/sprites2/ui/progress_track.png",
+  "ring_white": "design/gen11/sprites/money/06.png",
+  "round_btn": "design/gen12/sprites/round-btn-derived/01-idle.png",
+  "round_btn_pressed": "design/gen12/sprites/round-btn-derived/02-pressed.png",
+  "savings_pill": "design/screens2/sprites/savings_pill.png",
+  "savings_pill_jar": "design/gen12/sprites/controls2/04.png",
+  "segmented": "design/screens2/sprites/segmented.png",
+  "sel_ring": "design/sprites2/coins/ring_25.png",
+  "sel_ring_valid": "design/sprites2/coins/ring_25.png",
+  "shadow_round": "design/sprites2/coins/shadow_round.png",
+  "shadow_square": "design/sprites2/pieces/shadow_square.png",
+  "sheet_frame": "design/gen12/sprites/panels2/02.png",
+  "sheet_handle": "design/screens2/sprites/sheet_handle.png",
+  "streak_chip": "design/gen12/sprites/controls2/05.png",
+  "street_sign": "design/gen12/sprites/controls2/06.png",
+  "strip_left": "design/gen12/sprites/paper2/02.png",
+  "tab_coral": "design/screens2/sprites/tab_coral.png",
+  "tab_yellow": "design/screens2/sprites/tab_yellow.png",
+  "tag_body": "design/sprites2/ui/tag.png",
+  "tag_bubble": "design/gen11/sprites/kitA-paper/09.png",
+  "tag_pointer": "design/sprites2/ui/tag_pointer.png",
+  "tape": "design/screens2/sprites/tape.png",
+  "tile_blue": "design/sprites2/board/tile_blue.png",
+  "tile_highlight": "design/sprites2/board/tile_highlight.png",
+  "tile_light": "design/sprites2/board/tile_light.png",
+  "toast": "design/screens2/sprites/toast.png",
+  "toggle_off": "design/screens2/sprites/toggle_off.png",
+  "toggle_on": "design/screens2/sprites/toggle_on.png"
+ }
+}

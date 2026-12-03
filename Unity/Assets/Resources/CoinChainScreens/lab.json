@@ -1,0 +1,16 @@
+{
+  "_doc": "Engine layout in the screens2 format: the developer Lab (5 taps on the version line in Settings). Rows are added by code.",
+  "include": ["_scrim.json"],
+  "elements": [
+    {"id": "card", "type": "image", "sprite": "popup_frame", "slice_scale": 0.87805, "anchor": "mc", "x": 0, "y": 8, "w": 342, "h": 640, "elev": "popup", "compact": {"w": 328, "h": 560},
+     "children": [
+      {"id": "tab", "type": "image", "sprite": "tab_yellow", "anchor": "tc", "pivot": "mc", "w": 220, "h": 56, "rotate": -1.5, "elev": "paper",
+       "children": [
+        {"id": "tab_title", "type": "text", "text": "Lab", "style": "title", "insetx": [12, 12], "insety": [0, 0], "align": "center", "center_in": "parent_face"}]},
+      {"id": "view", "type": "group", "parent": "card.face", "anchor": "tl", "insetx": [16, 16], "y": 36, "insety": [36, 100],
+       "children": [
+        {"id": "rows", "type": "group", "anchor": "tl", "insetx": [0, 0], "y": 0, "h": 900}]},
+      {"id": "done", "type": "button", "variant": "primary", "size": "L", "label": "Done", "parent": "card.face", "anchor": "bc", "y": -24, "insetx": [24, 24]}
+     ]}
+  ]
+}

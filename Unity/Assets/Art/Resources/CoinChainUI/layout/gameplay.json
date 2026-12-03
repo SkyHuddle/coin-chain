@@ -1,0 +1,5 @@
+{
+  "title": "Gameplay, idle",
+  "include": ["_play_base.json"],
+  "elements": []
+}

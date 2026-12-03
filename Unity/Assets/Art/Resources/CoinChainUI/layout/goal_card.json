@@ -1,0 +1,28 @@
+{
+  "title": "Auto goal card at level start (main loop): a paper note on the board for 1.6 s or until the first touch. No button, no extra tap.",
+  "include": ["_play_base.json"],
+  "include_inactive": true,
+  "elements": [
+    {"id": "scrim", "type": "rect", "parent": "screen", "fill": {"color": "navy", "opacity": 0.25}, "bleed": true, "decor": true, "role": "scrim.light"},
+    {"id": "gcard", "type": "image", "sprite": "note", "parent": "board", "anchor": "mc", "x": 0, "y": 0, "w": 312, "h": 204, "rotate": -2, "elev": "float", "role": "goalcard",
+     "compact": {"w": 296, "h": 194},
+     "children": [
+      {"id": "gc_title", "type": "text", "text": "Level 12", "style": "title", "anchor": "tc", "insetx": [24, 24], "y": 24, "h": 32, "align": "center", "role": "goalcard.title",
+       "compact": {"y": 20}},
+      {"id": "gc_r1", "type": "group", "anchor": "tc", "y": 72, "w": 208, "h": 40, "role": "goalcard.row",
+       "compact": {"y": 64},
+       "children": [
+        {"id": "gc_r1_icon", "type": "image", "sprite": "coin_25", "anchor": "ml", "w": 40, "h": 40, "role": "goalcard.icon"},
+        {"id": "gc_r1_text", "type": "text", "text": "Make 3 quarters", "style": "body_l", "anchor": "ml", "x": 52, "w": 156, "h": 40, "align": "left", "role": "goalcard.text"}
+       ]},
+      {"id": "gc_r2", "type": "group", "anchor": "tc", "y": 124, "w": 208, "h": 40, "role": "goalcard.row",
+       "compact": {"y": 112},
+       "children": [
+        {"id": "gc_r2_icon", "type": "image", "sprite": "bill", "anchor": "ml", "w": 40, "h": 40, "fit": "contain", "role": "goalcard.icon"},
+        {"id": "gc_r2_text", "type": "text", "text": "Save $2", "style": "body_l", "anchor": "ml", "x": 52, "w": 156, "h": 40, "align": "left", "role": "goalcard.text"}
+       ]},
+      {"id": "gc_moves", "type": "text", "text": "18 moves", "style": "body", "anchor": "bc", "insetx": [24, 24], "y": -16, "h": 20, "align": "center", "role": "goalcard.moves",
+       "compact": {"y": -14}}
+     ]}
+  ]
+}

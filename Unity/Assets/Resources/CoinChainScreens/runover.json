@@ -1,0 +1,20 @@
+{
+  "_doc": "Engine layout in the screens2 format: Free Play / 40-move run over (E.9). Pays no savings.",
+  "include": ["_popup_play.json"],
+  "elements": [
+    {"id": "card", "type": "image", "sprite": "popup_frame", "slice_scale": 0.87805, "anchor": "mc", "x": 0, "y": 8, "w": 342, "h": 420, "elev": "popup", "role": "popup.card",
+     "compact": {"w": 328},
+     "children": [
+      {"id": "tab", "type": "image", "sprite": "tab_yellow", "anchor": "tc", "pivot": "mc", "w": 220, "h": 56, "rotate": -1.5, "elev": "paper",
+       "children": [
+        {"id": "tab_title", "type": "text", "text": "Run over", "style": "title", "insetx": [12, 12], "insety": [0, 0], "align": "center", "center_in": "parent_face"}]},
+      {"id": "lead", "type": "text", "text": "Total saved", "style": "body", "parent": "card.face", "anchor": "tc", "insetx": [24, 24], "y": 36, "h": 20, "align": "center"},
+      {"id": "amount", "type": "text", "text": "$0", "style": "hero", "parent": "card.face", "anchor": "tc", "insetx": [24, 24], "y": 64, "h": 48, "align": "center"},
+      {"id": "best", "type": "text", "text": "Best $0", "style": "heading", "parent": "card.face", "anchor": "tc", "insetx": [24, 24], "y": 120, "h": 24, "align": "center"},
+      {"id": "stats", "type": "text", "text": "", "style": "body", "parent": "card.face", "anchor": "tc", "insetx": [24, 24], "y": 152, "h": 20, "align": "center"},
+      {"id": "again", "type": "button", "variant": "primary", "size": "L", "label": "Play Again", "parent": "card.face", "anchor": "tc", "y": 196, "insetx": [24, 24]},
+      {"id": "home", "type": "button", "variant": "tertiary", "size": "text", "label": "Home", "parent": "card.face", "anchor": "tc", "y": 272, "w": 120},
+      {"id": "copy", "type": "button", "variant": "tertiary", "size": "text", "label": "Copy playtest log", "parent": "card.face", "anchor": "tc", "y": 324, "w": 220}
+     ]}
+  ]
+}

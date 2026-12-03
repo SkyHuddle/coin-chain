@@ -1,0 +1,29 @@
+{
+  "title": "Free Play entry popup (from home): endless board, best run shown, move limit choice, resume a saved run.",
+  "include": ["_home_base.json", "_scrim.json"],
+  "include_inactive": true,
+  "patch": {"nav_free_icon": {"tint": null, "opacity": 1.0}, "nav_free_lock": {"hidden": true}, "nav_free_label": {"text": "Free Play", "color": "ink"}},
+  "elements": [
+    {"id": "card", "type": "image", "sprite": "popup_frame", "slice_scale": 0.87805, "anchor": "mc", "x": 0, "y": 8, "w": 342, "h": 418, "elev": "popup", "role": "popup.card",
+     "compact": {"w": 328},
+     "children": [
+      {"id": "tab", "type": "image", "sprite": "tab_yellow", "anchor": "tc", "pivot": "mc", "w": 220, "h": 56, "rotate": -1.5, "elev": "paper", "role": "popup.title_tab",
+       "children": [
+        {"id": "tab_title", "type": "text", "text": "Free Play", "style": "title", "insetx": [12, 12], "insety": [0, 0], "align": "center", "center_in": "parent_face", "role": "popup.title"}
+       ]},
+      {"id": "close", "type": "image", "sprite": "close", "anchor": "tr", "pivot": "mc", "x": -8, "y": 8, "w": 40, "h": 40, "interactive": true, "hit": 48, "elev": "control", "overhang": true, "role": "popup.close"},
+      {"id": "lead", "type": "text", "text": "No goal. Make as much as you can.", "style": "body", "parent": "card.face", "anchor": "tc", "insetx": [24, 24], "y": 32, "h": 20, "align": "center", "role": "popup.subtitle"},
+      {"id": "best", "type": "group", "parent": "card.face", "anchor": "tc", "y": 76, "w": 176, "h": 48, "role": "freeplay.best", "children": [
+        {"id": "best_icon", "type": "image", "sprite": "obj_jar", "anchor": "ml", "w": 40, "h": 48, "fit": "contain", "role": "freeplay.best_icon"},
+        {"id": "best_text", "type": "text", "text": "Best $12.40", "style": "heading", "anchor": "ml", "x": 52, "w": 124, "h": 48, "align": "left", "role": "freeplay.best_text"}]},
+      {"id": "moves_label", "type": "text", "text": "Moves", "style": "body_l", "parent": "card.face", "anchor": "tl", "insetx": [24, 24], "y": 148, "h": 24, "align": "left", "role": "settings.label"},
+      {"id": "seg", "type": "image", "sprite": "segmented", "parent": "card.face", "anchor": "tc", "insetx": [24, 24], "y": 180, "h": 44, "slice_scale": "height", "interactive": true, "role": "segmented",
+       "children": [
+        {"id": "seg_a", "type": "text", "text": "Limited", "style": "body_l", "anchor": "ml", "x": 6, "w": 124, "insety": [4, 8], "align": "center", "role": "segmented.label_on"},
+        {"id": "seg_b", "type": "text", "text": "No limit", "style": "label_enamel", "anchor": "mr", "x": -6, "w": 124, "insety": [4, 8], "align": "center", "role": "segmented.label_off"}
+       ]},
+      {"id": "play", "type": "button", "variant": "primary", "size": "L", "label": "Play", "parent": "card.face", "anchor": "tc", "y": 248, "insetx": [24, 24]},
+      {"id": "resume", "type": "button", "variant": "tertiary", "size": "text", "label": "Resume run · $3.20", "parent": "card.face", "anchor": "tc", "y": 324, "w": 220}
+     ]}
+  ]
+}

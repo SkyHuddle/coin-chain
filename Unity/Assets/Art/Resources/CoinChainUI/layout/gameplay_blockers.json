@@ -1,0 +1,19 @@
+{
+  "title": "Gameplay with IOU slips, boxes and gaps (place 2 onward).",
+  "include": ["_play_base.json"],
+  "patch": {
+    "g1_icon": {"sprite": "obj_iou", "fit": "contain"}, "g1_count": {"text": "4"},
+    "g2_icon": {"sprite": "obj_box", "fit": "contain"}, "g2_count": {"text": "3"},
+    "moves_num": {"text": "22"},
+    "board": {"cells": [
+       "5 1 B 10 1 5",
+       "I1 5 1 I10 B 1",
+       "1 10 5 1 25 10",
+       "B 10 I5 5 1 I1",
+       "1 5 5 5 10 5",
+       "G 1 10 1 5 G",
+       "10 1 1 25 1 5"
+    ]}
+  },
+  "elements": []
+}

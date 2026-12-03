@@ -1,0 +1,37 @@
+{
+  "title": "Win card (after the 'Well saved!' banner and the moves-to-change beat)",
+  "include": ["_play_base.json"],
+  "include_inactive": true,
+  "patch": {"moves_num": {"text": "0"}, "jar": {"sprite": "jar_3"}, "jar_label": {"text": "$4"}},
+  "elements": [
+    {"id": "scrim", "type": "rect", "parent": "screen", "fill": {"color": "navy", "opacity": 0.45}, "bleed": true, "decor": true, "role": "scrim"},
+    {"id": "card", "type": "image", "sprite": "popup_frame", "slice_scale": 0.87805, "anchor": "mc", "x": 0, "y": 8, "w": 342, "h": 472, "elev": "popup", "role": "popup.card",
+     "compact": {"w": 328, "h": 436, "y": 10},
+     "children": [
+      {"id": "tab", "type": "image", "sprite": "tab_yellow", "anchor": "tc", "pivot": "mc", "x": 0, "y": 0, "w": 220, "h": 56, "rotate": -1.5, "elev": "paper", "role": "popup.title_tab",
+       "children": [
+        {"id": "tab_title", "type": "text", "text": "Level 12", "style": "title", "insetx": [12, 12], "insety": [0, 0], "align": "center", "center_in": "parent_face", "role": "popup.title"}
+       ]},
+      {"id": "conf0", "type": "image", "sprite": "confetti_10", "parent": "card.face", "anchor": "tc", "x": -100, "y": 52, "w": 44, "rotate": 16, "decor": true, "role": "win.confetti", "compact": {"y": 40}},
+      {"id": "conf1", "type": "image", "sprite": "confetti_13", "parent": "card.face", "anchor": "tc", "x": -116, "y": 124, "w": 32, "rotate": -12, "decor": true, "role": "win.confetti", "compact": {"y": 100}},
+      {"id": "conf2", "type": "image", "sprite": "confetti_04", "parent": "card.face", "anchor": "tc", "x": 100, "y": 44, "w": 44, "rotate": -14, "decor": true, "role": "win.confetti", "compact": {"y": 34}},
+      {"id": "conf3", "type": "image", "sprite": "confetti_16", "parent": "card.face", "anchor": "tc", "x": 116, "y": 120, "w": 40, "rotate": 12, "decor": true, "role": "win.confetti", "compact": {"y": 96}},
+      {"id": "hero", "type": "image", "sprite": "jar_3", "parent": "card.face", "anchor": "tc", "y": 32, "h": 144, "role": "popup.hero",
+       "compact": {"h": 112}},
+      {"id": "amount", "type": "text", "text": "+$4.40", "style": "hero", "parent": "card.face", "anchor": "tc", "insetx": [24, 24], "y": 192, "h": 48, "align": "center", "role": "win.amount",
+       "compact": {"y": 160, "h": 44}},
+      {"id": "breakdown", "type": "text", "text": "Pay $1 · Bills $3 · Change 40¢", "style": "body", "parent": "card.face", "anchor": "tc", "insetx": [24, 24], "y": 244, "h": 20, "align": "center", "role": "win.breakdown",
+       "compact": {"y": 208}},
+      {"id": "wish", "type": "group", "parent": "card.face", "anchor": "tc", "insetx": [24, 24], "y": 288, "h": 48, "role": "win.wish_row",
+       "compact": {"y": 252},
+       "children": [
+        {"id": "wish_thumb", "type": "image", "sprite": "wish_record_player", "anchor": "ml", "x": 0, "w": 40, "h": 48, "fit": "contain", "role": "wish.thumb"},
+        {"id": "wish_name", "type": "text", "text": "Record player", "style": "body_l", "anchor": "tl", "x": 52, "y": 0, "w": 120, "h": 24, "align": "left", "valign": "baseline", "baseline": 17, "align_group": "wishrow", "role": "wish.name"},
+        {"id": "wish_price", "type": "text", "text": "$6.40 of $8", "style": "body", "anchor": "tr", "x": 0, "y": 0, "w": 96, "h": 24, "align": "right", "valign": "baseline", "baseline": 17, "align_group": "wishrow", "role": "wish.price"},
+        {"id": "wish_bar", "type": "progress", "value": 0.8, "anchor": "bl", "x": 52, "y": 0, "insetx": [52, 0], "h": 18, "role": "progress.card"}
+       ]},
+      {"id": "continue", "type": "button", "variant": "primary", "size": "L", "label": "Continue", "parent": "card.face", "anchor": "tc", "y": 360, "insetx": [24, 24], "role": "button.primary.L",
+       "compact": {"y": 324}}
+     ]}
+  ]
+}

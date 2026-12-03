@@ -1,0 +1,31 @@
+{
+  "title": "Pause: switches show their state; Restart and Home ask before throwing away the try.",
+  "include": ["_play_base.json", "_popup_play.json"],
+  "include_inactive": true,
+  "elements": [
+    {"id": "card", "type": "image", "sprite": "popup_frame", "slice_scale": 0.87805, "anchor": "mc", "x": 0, "y": 8, "w": 342, "h": 480, "elev": "popup", "role": "popup.card",
+     "compact": {"w": 328},
+     "children": [
+      {"id": "tab", "type": "image", "sprite": "tab_yellow", "anchor": "tc", "pivot": "mc", "w": 220, "h": 56, "rotate": -1.5, "elev": "paper", "role": "popup.title_tab",
+       "children": [
+        {"id": "tab_title", "type": "text", "text": "Paused", "style": "title", "insetx": [12, 12], "insety": [0, 0], "align": "center", "center_in": "parent_face", "role": "popup.title"}
+       ]},
+      {"id": "subtitle", "type": "text", "text": "Level 12 · My Place", "style": "body", "parent": "card.face", "anchor": "tc", "insetx": [24, 24], "y": 32, "h": 20, "align": "center", "role": "popup.subtitle"},
+      {"id": "rows", "type": "group", "parent": "card.face", "anchor": "tc", "insetx": [24, 24], "y": 76, "h": 148, "role": "settings.rows",
+       "children": [
+        {"id": "r1", "type": "group", "anchor": "tl", "insetx": [0, 0], "y": 0, "h": 44, "role": "settings.row", "children": [
+          {"id": "r1_label", "type": "text", "text": "Sound", "style": "body_l", "anchor": "ml", "x": 0, "w": 160, "h": 44, "align": "left", "role": "settings.label"},
+          {"id": "r1_toggle", "type": "toggle", "on": true, "anchor": "mr", "x": 0, "hit": 44}]},
+        {"id": "r2", "type": "group", "anchor": "tl", "insetx": [0, 0], "y": 52, "h": 44, "role": "settings.row", "children": [
+          {"id": "r2_label", "type": "text", "text": "Music", "style": "body_l", "anchor": "ml", "x": 0, "w": 160, "h": 44, "align": "left", "role": "settings.label"},
+          {"id": "r2_toggle", "type": "toggle", "on": false, "anchor": "mr", "x": 0, "hit": 44}]},
+        {"id": "r3", "type": "group", "anchor": "tl", "insetx": [0, 0], "y": 104, "h": 44, "role": "settings.row", "children": [
+          {"id": "r3_label", "type": "text", "text": "Vibration", "style": "body_l", "anchor": "ml", "x": 0, "w": 160, "h": 44, "align": "left", "role": "settings.label"},
+          {"id": "r3_toggle", "type": "toggle", "on": true, "anchor": "mr", "x": 0, "hit": 44}]}
+       ]},
+      {"id": "resume", "type": "button", "variant": "primary", "size": "L", "label": "Resume", "parent": "card.face", "anchor": "tc", "y": 248, "insetx": [24, 24]},
+      {"id": "restart", "type": "button", "variant": "secondary", "size": "M", "label": "Restart", "parent": "card.face", "anchor": "tc", "y": 324, "insetx": [24, 24]},
+      {"id": "home", "type": "button", "variant": "tertiary", "size": "text", "label": "Home", "parent": "card.face", "anchor": "tc", "y": 388, "w": 120}
+     ]}
+  ]
+}

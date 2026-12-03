@@ -1,0 +1,8 @@
+{
+  "title": "Gameplay, selection building (20¢ so far): lifted coins, one connected region, running sum. Nothing joins the coins; the rest of the board stays at full strength.",
+  "include": ["_play_base.json"],
+  "patch": {"board": {"select": [[3, 1], [4, 1], [4, 2]], "sel_state": "building"}},
+  "elements": [
+    {"id": "sum", "type": "sumtag", "parent": "board:4:2", "anchor": "tc", "pivot": "bc", "x": 0, "y": -12, "text": "20¢", "role": "sumtag"}
+  ]
+}

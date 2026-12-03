@@ -1,0 +1,3 @@
+Copied as text on 2026-11-30 (no plugin, no hooks).
+frontend-design: https://github.com/anthropics/skills (skills/frontend-design)
+game-feel, game-ui-ux: https://github.com/gamedev-skills/awesome-gamedev-agent-skills (skills/disciplines), Apache-2.0

@@ -1,0 +1,7 @@
+{
+  "name": "com.coinchain.core",
+  "displayName": "CoinChain Core Rules",
+  "version": "0.1.0",
+  "unity": "6000.3",
+  "description": "Pure C# 9 rules for CoinChain (no UnityEngine). Same source the console simulator (Sim/) builds via build.sh."
+}

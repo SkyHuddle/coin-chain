@@ -1,0 +1,31 @@
+{
+  "title": "Out of moves card (after the 1.2 s 'Out of moves' strip). Names what is missing; one tap to try again. Never says 'failed'.",
+  "include": ["_play_base.json", "_popup_play.json"],
+  "include_inactive": true,
+  "patch": {"moves": {"sprite": "moves_pill_low"}, "moves_num": {"text": "0"}, "g2_count": {"text": "0"}},
+  "elements": [
+    {"id": "card", "type": "image", "sprite": "popup_frame", "slice_scale": 0.87805, "anchor": "mc", "x": 0, "y": 8, "w": 342, "h": 448, "elev": "popup", "role": "popup.card",
+     "compact": {"w": 328, "h": 424},
+     "children": [
+      {"id": "tab", "type": "image", "sprite": "tab_coral", "anchor": "tc", "pivot": "mc", "w": 220, "h": 56, "rotate": -1.5, "elev": "paper", "role": "popup.title_tab",
+       "children": [
+        {"id": "tab_title", "type": "text", "text": "Out of moves", "style": "title", "insetx": [12, 12], "insety": [0, 0], "align": "center", "center_in": "parent_face", "role": "popup.title"}
+       ]},
+      {"id": "hero", "type": "image", "sprite": "jar_1", "parent": "card.face", "anchor": "tc", "x": -12, "y": 32, "h": 112, "role": "popup.hero", "compact": {"h": 96}},
+      {"id": "hero_coin", "type": "image", "sprite": "coin_25", "parent": "card.face", "anchor": "tc", "x": 48, "y": 96, "w": 48, "h": 48, "rotate": -14, "decor": true, "role": "popup.hero_prop", "compact": {"y": 80}},
+      {"id": "headline", "type": "text", "text": "So close!", "style": "title", "parent": "card.face", "anchor": "tc", "insetx": [24, 24], "y": 160, "h": 32, "align": "center", "role": "lose.headline",
+       "compact": {"y": 144}},
+      {"id": "missing", "type": "image", "sprite": "tab_yellow", "parent": "card.face", "anchor": "tc", "y": 208, "w": 192, "h": 56, "rotate": 1, "elev": "paper", "role": "lose.missing",
+       "compact": {"y": 192},
+       "children": [
+        {"id": "missing_row", "type": "group", "anchor": "mc", "w": 124, "h": 40, "role": "lose.missing_row",
+         "children": [
+          {"id": "missing_icon", "type": "image", "sprite": "coin_25", "anchor": "ml", "w": 36, "h": 36, "role": "lose.missing_icon"},
+          {"id": "missing_text", "type": "text", "text": "1 left", "style": "numeral_m", "anchor": "ml", "x": 48, "w": 76, "h": 40, "align": "left", "role": "lose.missing_text"}
+         ]}
+       ]},
+      {"id": "retry", "type": "button", "variant": "primary", "size": "L", "label": "Try Again", "parent": "card.face", "anchor": "tc", "y": 288, "insetx": [24, 24], "compact": {"y": 272}},
+      {"id": "home", "type": "button", "variant": "tertiary", "size": "text", "label": "Home", "parent": "card.face", "anchor": "tc", "y": 364, "w": 120, "compact": {"y": 348}}
+     ]}
+  ]
+}
